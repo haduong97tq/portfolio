@@ -498,6 +498,7 @@ h2 em{padding-block:.14em}
 #du-an .brand-more{margin-top:12px;color:#315bd6;background:transparent;border:0;font-weight:700;font-size:13px;padding:4px 0;cursor:pointer}
 #du-an .brand-more:hover{text-decoration:underline}
 #du-an .gallery-more{text-align:center;margin-top:24px}
+#du-an .gallery-more:has(#more-brands[hidden]){display:none}
 #du-an #more-brands{border:1px solid #29416b;color:#172a47;background:transparent;border-radius:999px;padding:12px 22px;font-weight:700;cursor:pointer}
 #du-an #more-brands:hover{background:#e8efff}
 #du-an .gallery:has(.brand-panel[hidden]):has(.brand-panel:not([hidden]):only-child){grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -585,7 +586,7 @@ h2 em{padding-block:.14em}
 <button aria-label="Phát Mẹ có cần ăn nhiều để có nhiều sữa?" class="work-frame" data-brand="Bác sĩ Thắng" data-title="Mẹ có cần ăn nhiều để có nhiều sữa?" data-video="drthang-7532070995184700680" data-local-video="clips/drthang-full.mp4" data-src="clips/drthang-hover-v36.mp4" type="button"><img alt="" class="work-poster" id="poster-drthang-7532070995184700680" data-full="images/drthang-cover-v36.jpg" sizes="(max-width: 900px) 44vw, (max-width: 1450px) 16vw, 224px" width="540" height="960" decoding="async"/>
 <span aria-hidden="true" class="playline"><i></i></span><span aria-hidden="true" class="work-play"><svg height="20" viewBox="0 0 24 24" width="20"><path d="M8 5v14l12-7z" fill="currentColor"></path></svg></span>
 </button>
-</article></div><div class="brand-extra" hidden></div></section></div><div class="gallery-more"><button type="button" id="more-brands" aria-expanded="false">Xem thêm các video đã thực hiện</button></div></section>
+</article></div><div class="brand-extra" hidden></div></section></div><div class="gallery-more"><button type="button" id="more-brands" aria-expanded="false">Xem thêm các sản phẩm đã thực hiện</button></div></section>
 <section class="channels" id="kenh" aria-labelledby="channels"><div class="wrap">
 <div class="heading"><h2 id="channels">Kênh đã <em>đồng hành</em></h2><span class="rule"></span></div>
 <div class="channel-links"><a data-reveal-step="0" href="https://www.facebook.com/Drhieu.Aesthetic" rel="noopener noreferrer" target="_blank"><span class="channel-photo"><img alt="" data-full="images/channel-1.webp" width="800" height="296" decoding="async"/></span><span><strong>Lương Trung Hiếu</strong><small>Da liễu &amp; thẩm mỹ</small></span><svg aria-hidden="true" class="channel-arrow" height="17" viewBox="0 0 20 20" width="17"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a><a data-reveal-step="1" href="https://www.facebook.com/dr.thang.vn" rel="noopener noreferrer" target="_blank"><span class="channel-photo"><img alt="" data-full="images/channel-2.webp" width="800" height="296" decoding="async"/></span><span><strong>Thạc sĩ Vũ Công Thắng</strong><small>Nhi khoa · mẹ và bé</small></span><svg aria-hidden="true" class="channel-arrow" height="17" viewBox="0 0 20 20" width="17"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a><a data-reveal-step="2" href="https://www.facebook.com/bacsibinh.sankhoa" rel="noopener noreferrer" target="_blank"><span class="channel-photo"><img alt="" data-full="images/channel-3.webp" width="800" height="296" decoding="async"/></span><span><strong>Ths Nguyễn Vũ Bình</strong><small>Sản phụ khoa · hỏi đáp</small></span><svg aria-hidden="true" class="channel-arrow" height="17" viewBox="0 0 20 20" width="17"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a><a data-reveal-step="3" href="https://www.facebook.com/DongyTueYDuong" rel="noopener noreferrer" target="_blank"><span class="channel-photo"><img alt="" data-full="images/channel-4.webp" width="800" height="296" decoding="async"/></span><span><strong>Tuệ Y Đường</strong><small>Y học cổ truyền · dưỡng sinh</small></span><svg aria-hidden="true" class="channel-arrow" height="17" viewBox="0 0 20 20" width="17"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a></div><p class="more">Và nhiều kênh khác</p>
@@ -772,6 +773,7 @@ const io=new IntersectionObserver(entries=>{
 },{threshold:.03});
 $$('[data-reveal-step],.heading,.reel-name,.contact .wrap').forEach(el=>io.observe(el));
 let keyNow='all', allExpanded=false;
+const compactGallery=matchMedia('(max-width: 730px)');
 const moreBrands=$('#more-brands');
 function expandPanel(panel,expanded) {
  const extra=panel.querySelector('.brand-extra'), btn=panel.querySelector('.brand-more');
@@ -783,15 +785,18 @@ function filter(key) {
  keyNow=key;stopPreview();$('#reels').classList.toggle('single-brand',key!=='all'&&sections.filter(g=>g.dataset.category===key).length===1);
  pills.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.filter===key)));
  sections.forEach((group,i)=>{
-   group.hidden=key==='all'?!allExpanded&&i>=3:group.dataset.category!==key;
-   expandPanel(group,key!=='all'&&group.dataset.category===key);
+   group.hidden=key==='all'?compactGallery.matches&&!allExpanded&&i>=3:group.dataset.category!==key;
+   expandPanel(group,!compactGallery.matches||(key==='all'&&allExpanded)||(key!=='all'&&group.dataset.category===key));
+   const btn=group.querySelector('.brand-more');
+   if(btn)btn.hidden=!compactGallery.matches;
  });
- moreBrands.hidden=key!=='all'||sections.length<=3;
+ moreBrands.hidden=!compactGallery.matches||key!=='all'||sections.length<=3;
  moreBrands.setAttribute('aria-expanded',String(allExpanded));
- moreBrands.textContent=allExpanded?'Thu gọn danh sách':'Xem thêm các video đã thực hiện';
+ moreBrands.textContent=allExpanded?'Thu gọn danh sách':'Xem thêm các sản phẩm đã thực hiện';
  updatePosition();
 }
 moreBrands.addEventListener('click',()=>{allExpanded=!allExpanded;filter('all')});
+compactGallery.addEventListener('change',()=>filter(keyNow));
 sections.forEach(panel=>{
  const btn=panel.querySelector('.brand-more');
  if(btn)btn.addEventListener('click',()=>expandPanel(panel,btn.getAttribute('aria-expanded')!=='true'));
@@ -806,7 +811,7 @@ function hash(){
  if(!key||key==='du-an'){filter('all');return;}
  if(pills.some(btn=>btn.dataset.filter===key)){filter(key);$('#du-an').scrollIntoView()}
 }
-window.addEventListener('hashchange',hash);hash();
+window.addEventListener('hashchange',hash);filter('all');hash();
 function show(b){
  stopPreview();
  current=b;
