@@ -786,9 +786,8 @@ function filter(key) {
  pills.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.filter===key)));
  sections.forEach((group,i)=>{
    group.hidden=key==='all'?compactGallery.matches&&!allExpanded&&i>=3:group.dataset.category!==key;
-   expandPanel(group,!compactGallery.matches||(key==='all'&&allExpanded)||(key!=='all'&&group.dataset.category===key));
-   const btn=group.querySelector('.brand-more');
-   if(btn)btn.hidden=!compactGallery.matches;
+   // Keep each project mosaic compact; its own button reveals any additional clips.
+   expandPanel(group,false);
  });
  moreBrands.hidden=!compactGallery.matches||key!=='all'||sections.length<=3;
  moreBrands.setAttribute('aria-expanded',String(allExpanded));
