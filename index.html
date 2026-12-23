@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Portfolio của Hoàng Ánh Dương, Video Editor &amp; Designer tại Tuyên Quang. Xem video chuyên gia, câu chuyện thương hiệu, F&amp;B, dịch vụ và sản phẩm.">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f5f9ff">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<title>Hoàng Ánh Dương — Video Editor &amp; Designer</title>
+
+<style>@font-face{font-family:Montserrat;src:url(fonts/montserrat-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-medium.woff2) format("woff2");font-weight:500;font-display:swap}
+
+
+
+*{box-sizing:border-box}
+:root{--ink:#0b1530;--blue:#245bff;--line:#dce6f4;--muted:#435372;--time:.38s cubic-bezier(.22,.75,.24,1);--g:clamp(22px,7.25vw,126px);--nav:80px}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav)}
+body{margin:0;background:#fff;color:var(--ink);font:500 15px/1.5 Montserrat,"Segoe UI",sans-serif;letter-spacing:-.02em}
+body:has(dialog[open]){overflow:hidden}
+a,button{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+button{background:none;border:0;padding:0;cursor:pointer;font:inherit;letter-spacing:inherit}
+:focus-visible{outline:3px solid #ff9748;outline-offset:4px}
+::selection{background:#244fff;color:white}
+h1,h2,p,ul{margin:0;padding:0}
+ul{list-style:none}
+img,svg{display:block}
+.wrap{width:min(1240px,100% - var(--g)*2);margin-inline:auto}
+header{position:sticky;z-index:15;top:0;background:#f5f9ffdc;backdrop-filter:blur(22px);border-bottom:1px solid #1a4bb511}
+header nav,.links,.logo,.btn,.buttons,.info,.info>*,.details,.details>a,.role,.intro-tools,.intro-tools li,.heading,.filters,.channel-links a,.actions,footer .wrap,.film-head,.film-foot,.source{display:flex;align-items:center}
+header nav{height:var(--nav);justify-content:space-between;position:relative}
+.logo{gap:16px;letter-spacing:-.045em;font-size:18px;font-weight:700}
+.sig{width:78px;color:var(--blue)}
+.logo span{border-left:1px solid #c8d4e7;padding-left:16px;line-height:1.15}
+.links{gap:clamp(22px,3vw,52px);font-size:14px;position:absolute;left:51%;transform:translateX(-50%);white-space:nowrap}
+.links a{padding:13px 0;position:relative;transition:color var(--time)}
+.links a:after{content:'';position:absolute;bottom:5px;height:2px;left:0;right:0;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform var(--time)}
+.links a:is(:hover,[aria-current]){color:var(--blue)}
+.links a:is(:hover,[aria-current]):after{transform:scaleX(1)}
+.btn{justify-content:center;gap:12px;font-size:15px;border-radius:40px;font-weight:700;height:56px;padding:0 27px;transition:transform var(--time),box-shadow var(--time),background-color var(--time),color var(--time)}
+.btn svg,.channel-arrow,footer a svg{transition:transform var(--time)}
+.contact-top{background:var(--ink);color:#fff;height:44px;padding:0 22px;font-size:14px}
+.hamburger{display:none}
+.cover{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 86% 18%,#c9dcff 0%,transparent 42%),linear-gradient(113deg,#fafcff 3%,#edf5ff 55%,#b3ceff)}
+.sky,.sky>svg,.sky:before{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.sky:before{content:"";background-image:linear-gradient(#4381cf18 1px,transparent 1px),linear-gradient(90deg,#4381cf18 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(102deg,transparent 16%,#0009 62%,transparent)}
+.sky>svg{overflow:visible}
+.ribbons{transform-origin:75% 60%;animation:drift 13s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(1.6%,2.5%) scale(1.06,1.17)}}
+.hero{display:grid;grid-template-columns:55% 45%;align-items:center;padding-block:clamp(58px,5.1vw,82px) clamp(64px,5.7vw,90px)}
+.bio{position:relative;z-index:2}
+.role{gap:16px;text-transform:uppercase;font-size:clamp(12px,1.03vw,16px);letter-spacing:.147em;font-weight:700;color:#184ad8}
+.role i{margin-left:3px;transform:skew(-19deg);width:5px;height:1.15em;background:#194bfb;box-shadow:8px 0 #527fff,16px 0 #96bdff;margin-right:12px}
+h1{font-size:min(7.98vw,116px);line-height:1.035;letter-spacing:-.055em;margin:24px 0 26px -.055em;white-space:nowrap}
+h1 span,h2 em{font-style:normal;color:#1b55fc;background:linear-gradient(112deg,#183eef 4%,#1763ff 42%,#00b8ff 59%,#2158ff 80%,#354bff);background-size:158% 100%;background-clip:text;-webkit-text-fill-color:transparent;animation:shine 7s ease-in-out alternate 2}
+h1 span{padding-right:.08em}
+@keyframes shine{to{background-position:75% center}}
+.info,.details{gap:20px;color:var(--muted);font-size:clamp(13px,1.04vw,16px)}
+.info>*,.details>a{gap:8px}
+.info span:after{content:"";height:15px;width:1px;background:#b7c9e2;margin-left:12px}
+.info svg,.details svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.info a:hover{color:var(--blue)}
+.buttons{gap:14px;margin-top:36px}
+.primary{color:white;background:linear-gradient(107deg,#1944ed,#246bff);box-shadow:0 8px 23px -8px #0f51ff96,inset 0 1px 1px #fff4}
+.outline{border:1px solid #b7c8e3;background:#fff8}
+.visual{width:66%;position:relative;justify-self:center;margin-left:8%;perspective:1100px}
+.camera{transform:rotate(4deg);position:relative;background:#ffffffb8;border:1px solid white;box-shadow:0 35px 68px -16px #123e9966,0 7px 18px #2a5bb02e,inset 0 0 8px white;padding:8px;border-radius:30px;transition:transform .65s ease-out}
+.lens{position:relative;overflow:hidden;border-radius:22px;background:#005297;aspect-ratio:.765}
+.lens>img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.lens:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#05195088,transparent 31%,transparent 74%,#00143740)}
+.focus{position:absolute;z-index:2;inset:5.6% 7%;color:white;font:600 12px/1.2 Consolas,monospace;letter-spacing:.06em}
+.focus i{width:7%;aspect-ratio:1;position:absolute;border:solid #fff;border-width:2px 0 0 2px}
+.focus i:nth-child(2){right:0;transform:rotate(90deg)}
+.focus i:nth-child(3){right:0;bottom:0;transform:rotate(180deg)}
+.focus i:nth-child(4){bottom:0;transform:rotate(-90deg)}
+.rec,.code{display:flex;align-items:center;gap:7px;position:absolute;text-shadow:0 1px 5px #08183c70}
+.rec{left:5%;top:4%}
+.rec:before{content:'';width:8px;height:8px;border-radius:50%;background:#ff4149;box-shadow:0 0 10px #ff5366;animation:pulse 2.2s infinite}
+@keyframes pulse{50%{opacity:.56}}
+.code{right:5%;bottom:3%;font-weight:500}
+.timeline{width:79%;position:absolute;left:-26%;bottom:9.5%;transform:rotate(-4deg);padding:3.1%;border-radius:16px;border:1px solid #fff;background:#f7fbffcf;backdrop-filter:blur(18px);box-shadow:0 14px 34px -7px #00276743,0 2px 6px #12356b12;animation:float 6s ease-in-out infinite alternate}
+@keyframes float{to{transform:translateY(-6px) rotate(-2deg)}}
+.scale{height:7px;margin-bottom:5px;background:repeating-linear-gradient(90deg,#7386ae 0 1px,transparent 1px 20px),repeating-linear-gradient(90deg,#8a9ec1 0 1px,transparent 1px 5px) 0 100%/100% 50% no-repeat}
+.shots{display:flex;gap:1px;border-radius:5px;overflow:hidden}
+.shots span{flex:1;aspect-ratio:.82;background-size:cover;background-position:center}
+.shots span:nth-child(3n+2){margin-right:3px}
+.sound{margin-top:4px;width:100%;color:#2762f9;border-radius:4px;background:#b7d5ff}
+.head{position:absolute;top:5%;bottom:6%;left:38%;width:2px;background:#124bfd;box-shadow:0 1px 2px #fff;animation:edit 12s infinite ease-in-out alternate}
+.head:before{content:"";width:11px;height:11px;position:absolute;left:50%;transform:translateX(-50%);background:inherit;clip-path:polygon(0 0,100% 0,100% 57%,50% 100%,0 57%)}
+@keyframes edit{0%{left:24%}45%{left:57%}65%{left:49%}100%{left:90%}}
+.bio>*,.visual{animation:enter .8s cubic-bezier(.18,.82,.22,1) backwards}
+.bio h1{animation-delay:.08s}.info{animation-delay:.16s}.buttons{animation-delay:.23s}.visual{animation-delay:.12s}
+@keyframes enter{from{opacity:0;transform:translateY(23px)}}
+.tools{border-block:1px solid #dfe9f7;background:#fcfdff}
+.intro-tools{justify-content:space-between;gap:10px;padding:clamp(22px,2.25vw,36px) 0}
+.intro-tools li{font-size:clamp(13px,1.12vw,17px);gap:12px;font-weight:700;color:#273451;letter-spacing:-.04em}
+.tile{width:clamp(34px,3vw,48px);aspect-ratio:1;display:grid;place-items:center;border-radius:23%;font:600 clamp(19px,1.75vw,27px)/1 Arial,sans-serif;letter-spacing:-.045em;transition:transform var(--time)}
+.ae,.pr{background:#00005b;color:#99f}
+.cc{background:#fff;color:#0c0c15;border:1px solid var(--line)}
+.fc{background:#111835}.ps{background:#001e36;color:#31a8ff}.ai{background:#300;color:#ff9a00}.tile svg{width:92%}
+.projects,.channels{padding-block:clamp(60px,6.1vw,96px)}
+.heading{gap:32px}
+h2{font-size:clamp(36px,4.1vw,64px);line-height:1.15;letter-spacing:-.05em}
+.rule{height:1px;flex:1;background:var(--line)}
+.count,.category{color:var(--muted);font-size:14px}
+.filters{gap:8px;flex-wrap:wrap;margin:30px 0}
+.filters button{background:#f3f6fb;padding:11px 19px;border-radius:60px;font-size:14px;transition:all var(--time)}
+.filters button:hover{background:#e5eeff;color:var(--blue)}
+.filters button[aria-pressed=true]{background:var(--ink);color:white}
+.gallery,.channel-links{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.4vw,22px)}
+.work-frame{display:block;position:relative;overflow:hidden;width:100%;aspect-ratio:9/16;background:#dbe6fc;border-radius:17px;isolation:isolate}
+.work-poster{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.17,.68,.27,1)}
+.work-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#07153182,transparent 30%)}
+.work-play{width:41px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;color:white;position:absolute;left:14px;bottom:14px;background:#ffffff38;border:1px solid #ffffffa3;backdrop-filter:blur(14px);z-index:1;transition:all var(--time)}
+.channels{background:#f5f9ff}
+.channel-links{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:38px}
+.channel-links a{flex-direction:column;align-items:stretch;position:relative;border-radius:18px;background:white;overflow:hidden;box-shadow:0 5px 24px #002c750a;transition:transform var(--time)}
+.channel-links a>span:nth-child(2){padding:20px 35px 20px 18px}
+.channel-links small{color:var(--muted);display:block;margin-top:4px}
+.channel-arrow{position:absolute;right:14px;bottom:47px;color:var(--blue)}
+.channel-photo{width:100%;aspect-ratio:800/296;display:block;overflow:hidden;position:relative;background:#123867}
+.channel-photo img{width:100%;height:100%;object-fit:cover}
+
+
+
+.more{text-align:center;margin-top:30px;color:var(--muted);font-size:14px}
+.strip,.ticker-track,.ticker-track li{display:flex;align-items:center}
+.strip{overflow:hidden;padding:25px 0}
+.ticker-track{flex:none;animation:marquee 48s linear infinite}
+.ticker-track li{white-space:nowrap;font-size:17px;font-weight:700;letter-spacing:-.035em}
+.ticker-track li:before{content:"✳";margin:0 32px;color:var(--blue);font:25px Arial,sans-serif}
+@keyframes marquee{to{transform:translateX(-100%)}}
+.contact{background:radial-gradient(ellipse at 50% 173%,#58cafb 2%,#175fff 51%,transparent 80%),linear-gradient(112deg,#0b2492,#103fec 49%,#1b35bd);color:white;text-align:center;padding:85px 0}
+.contact h2{font-size:clamp(42px,5.5vw,86px)}
+.actions,.details{justify-content:center;gap:15px;flex-wrap:wrap;margin-top:32px;color:#fff}
+.actions .outline{background:#ffffff0a;border-color:#ffffff80}
+.white{background:#fff;color:#123ed9}
+.details{gap:26px;font-size:14px}
+.details a:hover,.source:hover{text-decoration:underline}
+footer .wrap{padding:26px 0;justify-content:space-between;font-size:13px;gap:12px}
+footer a,dialog button{background:#eff4fe;border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+dialog{border:none;padding:0;background:#fff;color:inherit;border-radius:20px;width:min(480px,94vw);max-width:none;max-height:96dvh}
+dialog::backdrop{background:#030d27c9;backdrop-filter:blur(9px)}
+.film-head,.film-foot{padding:12px 17px;gap:9px}
+.film-head{justify-content:space-between}
+.film-head h2{font-size:16px;letter-spacing:-.03em;line-height:1.35}
+.source{font-size:13px;gap:7px;color:var(--blue);margin-right:auto}
+.film-screen{height:min(74vh,100dvh - 165px,760px);background:#060916}
+.film-screen iframe{width:100%;height:100%;border:0;display:block}
+dialog button:hover{background:var(--blue);color:white}
+dialog button:disabled{opacity:.32;cursor:default}
+@media(hover:hover){
+.btn:hover,.channel-links a:hover{transform:translateY(-3px);box-shadow:0 14px 28px -12px #0b339c60}
+.btn:hover svg,.channel-links a:hover .channel-arrow{transform:translate(2px,-2px)}
+.primary:hover svg{transform:scale(1.1)}
+.contact-top:hover{background:var(--blue)}
+.outline:hover{background:#fff;color:var(--blue)}
+.intro-tools li:hover .tile{transform:translateY(-3px) rotate(-6deg)}
+.work-frame:hover .work-poster{transform:scale(1.055)}
+.work-frame:hover .work-play{background:var(--blue);border-color:var(--blue);transform:scale(1.09)}
+footer a:hover svg{transform:translateY(-4px)}
+.visual:hover .camera{transform:rotate(1deg) scale(1.016)}
+.strip:hover .ticker-track{animation-play-state:paused}
+}
+@media(max-width:1100px){
+ :root{--g:5vw;--nav:72px}
+ .info{gap:12px}.info span:after{margin-left:4px}
+ .intro-tools li{gap:8px}
+ .filters button{font-size:13px;padding:10px 14px}
+ .timeline{left:-22%}
+ .channel-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+ 
+}
+@media(max-width:900px){
+ .logo span{display:none}.links{font-size:13px;left:47%}
+ .hero{grid-template-columns:56% 44%}.visual{width:77%}
+ .timeline{left:-19%;bottom:12%;border-radius:11px}.camera{border-radius:23px;padding:6px}.lens{border-radius:17px}
+ .focus{font-size:10px}.rec:before{width:6px;height:6px}
+ .buttons{margin-top:27px;gap:10px}.btn{height:46px;font-size:13px;padding:0 18px;gap:8px}
+ .info{font-size:12px;gap:9px}.info svg{width:15px}.info>*{gap:5px}
+ h1{font-size:8.3vw;margin:19px 0 22px -.05em}
+ .intro-tools{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 7vw;width:max-content;margin:auto}
+ .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .filters{gap:7px}.category{display:none}
+}
+@media(max-width:730px){
+ :root{--g:6vw;--nav:65px}
+ .hero{display:flex;flex-direction:column;gap:40px;padding:43px 0 47px}
+ .bio{text-align:center}
+ .buttons,.info,.role{justify-content:center}
+ h1{font-size:min(15.3vw,86px);margin:18px 0 22px;line-height:1.05}
+ .role{font-size:11px;gap:14px;letter-spacing:.12em}.role i{height:13px;width:4px;box-shadow:7px 0 #527fff,14px 0 #96bdff}
+ .visual{width:min(55vw,275px);margin-left:8%}
+ .timeline{left:-24%;bottom:11%}.sky>svg{inset:auto 0 -4% -60%;width:185%;height:66%}
+ .cover{background:radial-gradient(ellipse at 98% 75%,#9cbcff,transparent 60%),linear-gradient(155deg,#fcfdff 5%,#e7f2ff 82%)}
+ .sky:before{background-size:45px 45px;mask-image:linear-gradient(0deg,#000,transparent 87%)}
+ .hamburger{display:grid;align-content:center;justify-content:center;width:40px;height:44px;gap:6px;margin-right:-8px}
+ .hamburger span{width:22px;height:2px;background:var(--ink);transition:transform var(--time)}
+ .hamburger[aria-expanded=true] span:first-child{transform:translateY(4px) rotate(45deg)}
+ .hamburger[aria-expanded=true] span:last-child{transform:translateY(-4px) rotate(-45deg)}
+ .links{display:none;top:calc(100% + 1px);left:calc(-1 * var(--g));transform:none;right:calc(-1 * var(--g));padding:12px var(--g) 22px;box-shadow:0 18px 24px -20px #09205480;background:#f9fbff;flex-direction:column;gap:0;align-items:flex-start;font-size:16px}
+ .links.open{display:flex}
+ .sig{width:60px}.logo span{display:block;padding-left:10px}.logo{font-size:14px;gap:10px}
+ .contact-top{margin:0 10px 0 auto;height:37px;font-size:12px;padding:0 16px}
+ .contact-top svg{width:14px}
+ .intro-tools{width:100%;gap:20px 0}
+ .intro-tools li{flex-direction:column;font-size:12px;gap:6px}
+ .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .work-frame{border-radius:13px}.work-play{width:34px;left:10px;bottom:10px}
+ .heading{gap:15px}.count{font-size:12px}
+ .filters{margin:22px 0}.filters button{font-size:12px;padding:9px 13px}
+ .channel-links{margin-top:25px}.channel-links a>span:nth-child(2){padding:14px}
+ .channel-links a{font-size:13px;border-radius:12px}.channel-arrow{display:none}.channel-links small{font-size:11px}
+ .strip{padding:18px 0}.ticker-track li{font-size:14px}
+ .contact{padding:58px 0}.details{flex-direction:column;gap:12px;font-size:13px}
+ .actions{gap:8px;margin-top:25px}.actions .btn{padding:0 13px;font-size:12px;gap:6px}
+ footer .wrap{font-size:11px}
+ .projects,.channels{padding-block:48px}
+}
+@media(max-width:470px){
+ .channels .rule{display:none}.channels h2{font-size:8.65vw}
+ .info{font-size:clamp(10px,2.9vw,13px)}
+ .actions .btn{flex-direction:column;gap:5px;border-radius:15px;height:72px;flex:1;padding:0 3px;font-size:11px}
+ .intro-tools li{font-size:11px}
+ .focus{font-size:8px}.scale{height:5px;margin-bottom:3px}
+ .timeline{border-radius:9px}.sound{margin-top:3px}
+ .head:before{width:8px;height:8px}
+ .buttons{margin-top:23px}.buttons .btn{font-size:12px;padding:0 17px}
+}
+@media(max-width:365px){
+ .logo span{display:none}.info{gap:6px}.info span:after{margin-left:1px}
+ .intro-tools li{font-size:10px}
+ .buttons .btn{padding:0 13px}.filters button{font-size:11px}
+ .channel-links{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}
+ .strip{overflow:auto}.ticker-track[aria-hidden]{display:none}
+}
+@media(forced-colors:active){h1 span,h2 em{-webkit-text-fill-color:currentColor}}
+
+.preview-clip{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;pointer-events:none;opacity:0;transition:opacity .15s ease-out}
+.work-frame.previewing .preview-clip{opacity:1}
+.work-frame:after{transition:opacity .18s ease-out}
+.work-frame.previewing:after{opacity:0}
+.work-frame.previewing .work-play{opacity:0;transform:scale(.84);pointer-events:none}
+.work-frame:hover .work-poster{transform:none}
+.work-frame .work-play{transition:opacity .15s ease-out,transform var(--time),background-color var(--time),border-color var(--time)}
+.work-frame:not(:hover) .work-play{transition:none}
+.work-frame[data-video="17L8FZYTe5tSHL7ofI374Zh3MIQ0sxUTw"] .preview-clip{object-fit:contain;background:linear-gradient(#a60017,#72000c 65%,#390005)}
+
+
+/* Navigation and studio */
+header{background:rgba(248,251,255,.94);backdrop-filter:none;transition:box-shadow .3s,background-color .3s}
+header.scrolled{background:rgba(250,252,255,.85);backdrop-filter:blur(18px) saturate(140%);box-shadow:0 6px 32px -18px #223d7e40}
+.reading{position:absolute;inset:auto 0 -1px;height:2px;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#2341fc,#1478fc,#00b8ff);pointer-events:none}
+.cover{background:radial-gradient(ellipse at 14% 23%,#fff 0%,transparent 53%),radial-gradient(ellipse at 86% 19%,#bed2ff 0%,transparent 49%),linear-gradient(116deg,#f7faff 2%,#eef6ff 47%,#cae5ff)}
+.sky:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 56% 85%,#6cdcff50,transparent 50%),radial-gradient(ellipse at 67% 23%,#bddfff68,transparent 39%);animation:mist 12s ease-in-out infinite alternate;z-index:-2}
+@keyframes mist{to{transform:translate3d(9%,-4%,0) scale(1.08);opacity:.52}}
+.spot{position:absolute;top:0;left:0;width:510px;height:510px;margin:-255px 0 0 -255px;opacity:0;background:radial-gradient(circle,#fff9 0%,#c2eaff52 38%,transparent 69%);pointer-events:none;transition:opacity .45s;mix-blend-mode:screen}
+.spot.on{opacity:.8}
+.bio h1{animation:none;letter-spacing:-.055em;margin-top:clamp(20px,1.8vw,32px);margin-bottom:clamp(24px,2.15vw,36px)}
+.word{display:inline-block;font-style:normal;animation:word-in .82s cubic-bezier(.16,.86,.23,1) backwards}
+.word:first-child{animation-delay:.06s}.word:nth-child(2){animation-delay:.14s}
+.word:last-child{animation:word-in .85s .22s cubic-bezier(.16,.86,.23,1) backwards,shine 8s 1s ease-in-out alternate 2}
+@keyframes word-in{from{opacity:0;transform:translateY(.29em) rotate(1.25deg)}to{opacity:1;transform:none}}
+.info{animation-delay:.31s}.buttons{animation-delay:.36s}
+.shots span{background-image:url(images/timeline.webp);background-size:900% 100%}
+.timeline,.camera{transition:translate .5s cubic-bezier(.21,.74,.28,1),transform .5s ease-out}
+.btn{transition:translate .3s ease-out,transform var(--time),box-shadow var(--time),background-color var(--time),color var(--time)}
+.intro-tools li{transition:color .25s}
+.intro-tools .tile{box-shadow:0 5px 12px -6px #1220444d;transition:box-shadow .3s,transform .35s}
+.intro-tools li:hover{color:#1047d3}
+.intro-tools li:hover .tile{box-shadow:0 12px 20px -6px #22387252;transform:translateY(-5px) rotate(-4deg)}
+.cover.asleep *,.cover.asleep .rec:before,.cover.asleep .sky:after,.strip.asleep .ticker-track{animation-play-state:paused}
+.projects{padding-top:clamp(56px,5.6vw,90px)}
+.projects>.heading,.channels .heading{gap:clamp(16px,2.3vw,36px)}
+.filters{margin-block:30px 35px;gap:9px}
+.filters button{padding-inline:clamp(13px,1.27vw,20px);background:#f3f6fc;color:#314365}
+.filters button[aria-pressed=true]{color:white;box-shadow:0 4px 12px -4px #204dfa70;background:linear-gradient(111deg,#1846eb,#2467ff)}
+.gallery{row-gap:clamp(14px,1.6vw,26px)}
+.work-frame{background:linear-gradient(140deg,#e6edff,#cddcf5);border-radius:18px;box-shadow:0 5px 16px -9px #0d214645;transition:box-shadow .26s,transform .3s}
+.work-frame .work-play{width:clamp(32px,3vw,42px);left:6%;bottom:4%;box-shadow:0 3px 12px #0917341c}
+.work-frame:after{background:linear-gradient(180deg,#0916370a 0%,transparent 30%,transparent 62%,#06102d79);box-shadow:inset 0 0 0 1px #081b3a0a;border-radius:inherit}
+.work-frame .playline{position:absolute;pointer-events:none;bottom:3.5%;left:8%;width:84%;height:3px;background:#fff6;border-radius:4px;z-index:3;overflow:hidden;opacity:0}
+.playline i{display:block;width:100%;height:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#2869ff,#4be3ff);border-radius:inherit}
+.previewing .playline{opacity:1;transition:opacity .2s}
+.work-frame.previewing:after{background:linear-gradient(transparent 87%,#07153166);opacity:1}
+.work-frame[data-video="17L8FZYTe5tSHL7ofI374Zh3MIQ0sxUTw"] .work-poster{object-fit:contain;background:linear-gradient(#a60017,#72000c 65%,#390005)}
+.work-poster,.channel-photo img{opacity:0;transition:opacity .25s}
+.work-poster.loaded,.channel-photo img.loaded{opacity:1}
+.channels{background:linear-gradient(180deg,#f5f9ff,#eff5ff)}
+.channel-links a{box-shadow:0 8px 24px -12px #253b7e25}
+.more{margin-top:36px}
+.strip{border-block:1px solid #e4ecfd}
+.contact{isolation:isolate;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 165%,#43c9fe 0%,#1655f4 42%,transparent 77%),linear-gradient(112deg,#061544,#1035b6 53%,#051951);padding:clamp(76px,7.2vw,124px) 0}
+.contact .wrap{position:relative;z-index:1}
+.contact h2{letter-spacing:-.06em}
+.contact h2 span{color:#b9eaff;background:linear-gradient(100deg,#fff,#92e7ff);background-clip:text;-webkit-text-fill-color:transparent}
+.contact .actions{margin-top:36px}
+.contact .details{margin-top:34px;color:#edf6ff}
+.end-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.contact .btn.white{box-shadow:0 8px 24px -8px #07144966}
+.contact .btn.outline{background:#d6e4ff0f;border-color:#dde8fc80}
+@media(hover:hover){
+ .work-frame:hover{box-shadow:0 15px 32px -14px #102d7559}
+ .contact .btn.outline:hover{background:#fff;color:#174efa}
+}
+@media(max-width:900px){
+ .hero{padding-block:54px 60px}
+ .filters button{font-size:12px;padding:10px 14px}
+ .filters{gap:7px}
+}
+@media(min-width:731px) and (max-width:840px){
+ .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:730px){
+ .hero{padding:40px 0 47px}
+ .bio h1{margin:17px 0 21px}
+ .filters{margin:23px 0}
+ .work-frame{border-radius:14px}
+ .contact .actions{margin-top:24px}
+ .contact .details{margin-top:26px}
+ .contact{padding:62px 0}
+ .end-art{width:145%;left:-22.5%;opacity:.7}
+ .spot{display:none}
+}
+@media(max-width:540px){
+ .filters{display:grid;grid-template-columns:1fr 1.2fr}
+ .filters button{font-size:clamp(10px,3.05vw,13px);padding:11px 4px}
+ .channel-links a>span:nth-child(2){padding:12px}
+ .channel-links strong{font-size:clamp(11px,3.15vw,14px)}
+ .info{font-size:clamp(10px,3.05vw,13px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .spot{display:none}
+ .camera,.timeline,.btn{translate:none!important}
+}
+@media(forced-colors:active){.contact h2 span{-webkit-text-fill-color:currentColor}}
+.bio h1{letter-spacing:-.046em}
+h1 .word:last-child{padding-bottom:.15em;margin-bottom:-.15em}
+h2 em{padding-block:.14em}
+@media(max-width:380px){.bio h1{font-size:14.95vw}}
+.channel-links a>span:nth-child(2){position:relative;padding:18px 36px 18px 17px}
+.channel-links strong{font-size:clamp(14px,1.13vw,16px);line-height:1.35;letter-spacing:-.025em;text-wrap:balance}
+.channel-links small{font-size:13px;letter-spacing:-.02em}
+.channel-arrow{top:auto;bottom:46px;right:14px}
+@media(min-width:1101px) and (max-width:1230px){.channel-links a>span:nth-child(2){padding-inline:12px 28px}.channel-arrow{right:9px}.channel-links small{font-size:12px}}
+@media(max-width:730px){.channel-links a>span:nth-child(2){padding:15px}.channel-links strong{font-size:15px}.channel-links small{font-size:12px}}
+@media(max-width:580px){.channel-links{grid-template-columns:1fr;gap:20px}.channel-links a{border-radius:16px}.channel-links a>span:nth-child(2){padding:16px 38px 17px 17px}.channel-arrow{display:block;bottom:43px;right:16px}.channel-links strong{font-size:16px}.channel-links small{font-size:13px}}
+
+/* CV */
+.cv-download,.contact-top{flex:none;white-space:nowrap}
+.cv-download{margin-right:10px;height:44px;gap:8px;padding:0 18px;color:#164be1;background:#edf3ff;border:1px solid #bed2ff;font-size:14px}
+@media(hover:hover){.cv-download:hover{background:#dfeaff}.cv-download:hover svg{transform:translateY(2px)}}
+@media(min-width:731px){header .links{position:static;margin-inline:auto;transform:none}}
+@media(min-width:731px) and (max-width:960px){.logo span{display:none}.links{font-size:13px;gap:18px}.cv-download,.contact-top{padding:0 15px;height:42px;gap:7px;font-size:13px}}
+@media(max-width:730px){.cv-download{margin-left:auto;margin-right:7px;height:37px;font-size:12px;padding:0 13px;gap:6px}.cv-download svg{width:15px}.contact-top{margin-left:0;padding:0 13px;gap:6px}}
+@media(max-width:460px){.logo span{display:none}}
+@media(max-width:365px){.contact-top svg{display:none}.contact-top,.cv-download{padding:0 10px}.contact-top{margin-right:6px}}
+
+/* Compact video gallery */
+.projects{padding-block:clamp(34px,3.5vw,58px) clamp(44px,4vw,72px);--grid-gap:clamp(10px,1.05vw,17px)}
+.projects [hidden]{display:none!important}
+.projects>.heading{gap:clamp(13px,1.5vw,24px);margin-bottom:clamp(24px,2.1vw,36px)}
+.projects .count{background:#edf4ff;color:#2356cf;padding:7px 12px;font-size:13px;letter-spacing:-.025em;line-height:1.2;border-radius:20px;white-space:nowrap}
+.select-genre{position:relative;display:flex;align-items:center}
+.select-genre select{appearance:none;border:1px solid #d8e1f0;border-radius:12px;background:#fff;min-height:42px;font:500 14px Montserrat,sans-serif;padding:0 32px 0 40px;letter-spacing:-.02em;color:var(--ink);cursor:pointer}
+.select-genre svg{width:18px;color:var(--blue);position:absolute;left:13px;pointer-events:none}
+.select-genre svg:last-child{width:16px;left:auto;right:11px;color:var(--ink)}
+.select-genre select:hover{border-color:#9bb7ff;background:#f7faff}
+.projects .gallery{display:flex;flex-direction:column;gap:clamp(16px,1.65vw,28px)}
+.reel-row{display:grid;gap:var(--grid-gap);grid-template-columns:1.07fr repeat(5,minmax(0,1fr));align-items:center}
+.reel-name{margin:0;font-size:clamp(16px,1.47vw,23px);font-weight:700;line-height:1.3;letter-spacing:-.04em}
+.reel-name .amp{color:#235bfc}
+.genre-icon{display:grid;place-items:center;width:clamp(38px,3.45vw,54px);aspect-ratio:1;border-radius:30%;background:linear-gradient(130deg,#edf6ff,#deebff);color:#2159f6;margin-bottom:13px}
+.genre-icon svg{width:54%;height:54%}
+.projects .work-card{min-width:0}
+.projects .work-frame{aspect-ratio:3/4;border-radius:clamp(12px,1.2vw,18px);background:#e9effa;box-shadow:0 2px 7px -4px #112d5924}
+.projects .work-frame:after{background:linear-gradient(180deg,transparent 66%,#04132960);box-shadow:inset 0 0 0 1px #00193b0a}
+.projects .work-frame .work-play{left:6%;bottom:5%;width:clamp(27px,2.45vw,38px);background:#0a172950;border:1px solid #ffffffa0;backdrop-filter:blur(10px);box-shadow:none}
+.projects .work-frame .work-play svg{width:56%;height:56%}
+.projects .work-frame .playline{bottom:4%;left:6%;width:88%;height:2px}
+.projects .work-frame.previewing:after{background:linear-gradient(transparent 85%,#06153842)}
+.projects .work-frame .preview-clip{object-fit:contain;background:transparent}
+.projects .work-frame.previewing .work-poster{filter:blur(9px) brightness(.77);transform:scale(1.16)}
+.projects .work-frame.previewing:after{opacity:0}
+@media(hover:hover){
+ .projects .work-frame:hover{box-shadow:0 8px 24px -10px #0e246d66}
+}
+@media(max-width:940px){
+ .reel-row{grid-template-columns:1.2fr repeat(5,minmax(0,1fr))}
+ .reel-name{font-size:clamp(13px,1.7vw,16px)}
+ .genre-icon{width:34px;margin-bottom:8px}
+}
+@media(max-width:680px){
+ .projects{padding-block:32px 38px;--grid-gap:clamp(7px,2.1vw,12px)}
+ .reel-row{display:contents}
+.projects .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--grid-gap)}
+ .projects>.heading{gap:10px;margin-bottom:20px}
+ .projects h2{font-size:clamp(27px,7.9vw,37px)}
+ .projects .count,.projects .rule{display:none}
+ .select-genre{margin-left:auto}
+ .select-genre select{font-size:12px;min-height:38px;border-radius:10px;padding:0 25px 0 30px}
+ .select-genre svg{width:15px;left:9px}
+ .select-genre svg:last-child{width:14px;right:8px}
+ .projects .work-frame{border-radius:clamp(9px,2.7vw,14px);aspect-ratio:3/4}
+ .projects .work-frame .work-play{width:clamp(23px,5.8vw,29px);border-width:.8px}
+}
+@media(max-width:360px){
+ .projects h2{font-size:25px}
+ .select-genre select{padding:0 21px 0 10px;font-size:11px}
+ .select-genre svg:first-child{display:none}
+}
+
+</style><style id="bento-v24">
+#du-an .heading{margin-bottom:14px}
+#du-an .heading .rule{display:block;min-width:12px}
+#du-an .video-filters{display:flex;gap:8px;margin:0 0 20px;padding:4px 4px 7px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#bdcff2 transparent;overscroll-behavior-x:contain}
+#du-an .video-filters button{flex:0 0 auto;display:inline-flex;align-items:center;min-height:40px;padding:8px 15px;border:1px solid #e4ecfa;border-radius:999px;background:#f2f6fd;color:#314365;font:700 clamp(12px,1vw,14px)/1.2 Montserrat,sans-serif;white-space:nowrap;cursor:pointer}
+#du-an .video-filters button[aria-pressed="true"]{color:white;border-color:transparent;background:linear-gradient(111deg,#1846eb,#2467ff)}
+#du-an .video-filters button:focus-visible,#du-an .work-frame:focus-visible{outline:3px solid #245bff;outline-offset:2px}
+#du-an .gallery{display:flex;flex-direction:column;gap:clamp(18px,2vw,32px)}
+#du-an .bento{min-width:0;display:grid;gap:16px 18px;grid-template-columns:minmax(0,27fr) minmax(0,73fr);grid-template-areas:"lead heading" "lead short";grid-template-rows:auto 1fr;align-items:start;padding:clamp(20px,1.65vw,24px);border:1px solid #e3edfc;border-radius:24px;background:#f7faff}
+#du-an .bento-flip{grid-template-columns:minmax(0,73fr) minmax(0,27fr);grid-template-areas:"heading lead" "short lead"}
+#du-an .bento[hidden],#du-an .work-card[hidden]{display:none}
+#du-an .bento-head{grid-area:heading;display:flex;gap:12px;align-items:flex-start;min-width:0}
+#du-an .bento-head h3{font-size:clamp(19px,2.02vw,33px);font-weight:800;line-height:1.2;letter-spacing:-.05em;margin:0}
+#du-an .bento-head p{margin:7px 0 0;color:#405575;font-size:clamp(12px,1.03vw,15px);line-height:1.5}
+#du-an .bento-feature{grid-area:lead}
+#du-an .bento-secondary{grid-area:short;display:grid;align-self:end;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;min-width:0}
+#du-an .work-frame{aspect-ratio:9/16;display:block;width:100%;height:auto;border-radius:clamp(11px,1.3vw,18px)}
+#du-an .work-frame :is(.work-poster,.preview-clip){object-fit:cover}
+#du-an .work-frame[data-video="17L8FZYTe5tSHL7ofI374Zh3MIQ0sxUTw"] :is(.work-poster,.preview-clip){object-fit:contain;background:linear-gradient(#990015,#72000c 60%,#390005)}
+#du-an .work-frame.previewing .work-poster{filter:none;transform:none}
+#du-an .work-frame::after{background:linear-gradient(180deg,#0b16373b 0%,transparent 25%,transparent 56%,#060e25dc 100%);z-index:1}
+#du-an .work-frame.previewing::after{opacity:0}
+#du-an .work-frame .work-play{z-index:2;left:auto;right:6%;bottom:5%;width:clamp(24px,2.6vw,39px)}
+#du-an .work-frame .playline{z-index:3}
+#du-an .bento-brand,#du-an .bento-badge,#du-an .bento-title{position:absolute;z-index:2;pointer-events:none;transition:opacity .18s ease-out}
+#du-an .bento-brand,#du-an .bento-badge{top:6%;border-radius:20px;padding:.3em .55em;font-size:clamp(8px,.81vw,12px);font-weight:700;line-height:1.25;white-space:nowrap}
+#du-an .bento-brand{left:5%;max-width:78%;overflow:hidden;text-overflow:ellipsis;color:white;background:#10203e72;border:1px solid #ffffff59;backdrop-filter:blur(8px)}
+#du-an .bento-badge{right:5%;background:var(--blue);color:white}
+#du-an .bento-badge.led{color:#493106;background:#ffebad}
+#du-an .work-frame:has(.bento-badge) .bento-brand{max-width:51%}
+#du-an .bento-title{left:6%;right:calc(10% + clamp(24px,2.6vw,39px));bottom:5%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-align:left;color:white;text-shadow:0 1px 5px #06132b;font:700 clamp(10px,.92vw,13px)/1.3 Montserrat,sans-serif}
+#du-an .bento-feature .bento-title{font-size:clamp(13px,1.28vw,19px)}
+#du-an .previewing :is(.bento-title,.bento-brand,.bento-badge){opacity:0}
+@media(max-width:900px){
+ #du-an .bento,#du-an .bento-flip{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"heading" "lead" "short";gap:14px;padding:clamp(14px,2.8vw,22px)}
+ #du-an .bento-feature{width:min(100%,max(47%,168px),280px);justify-self:center}
+ #du-an .bento-secondary{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #du-an .bento-brand,#du-an .bento-badge{font-size:clamp(9px,2.7vw,12px)}
+ #du-an .bento-title{font-size:clamp(11px,2.85vw,15px)}
+}
+@media(prefers-reduced-motion:reduce){#du-an :is(.bento-brand,.bento-badge,.bento-title){transition:none}}
+</style>
+<style>
+#du-an [data-section="commercial"] .bento-secondary{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:900px){
+ #du-an [data-section="commercial"] .bento-secondary{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #du-an .bento-added-secondary{grid-column:1/-1;justify-self:center;width:calc((100% - 12px)/2)}
+}
+.film-screen video{display:block;width:100%;height:100%;object-fit:contain}
+.film-foot .source[hidden]{display:none}
+</style>
+<style>
+#du-an .bento-carousel{grid-area:short;min-width:0;align-self:end}
+#du-an .bento-carousel .bento-secondary{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;gap:12px;padding-block:3px}
+#du-an .bento-carousel .bento-secondary::-webkit-scrollbar{display:none}
+#du-an .bento-carousel .bento-secondary>.work-card{flex:0 0 calc((100% - 36px)/4);width:auto;min-width:0;scroll-snap-align:start}
+#du-an .bento-carousel .work-frame:focus-visible{outline-offset:-4px}
+#du-an .carousel-controls{display:flex;gap:8px;justify-content:flex-end;margin-top:9px}
+#du-an .carousel-controls[hidden]{display:none}
+#du-an .carousel-controls button{display:grid;place-items:center;width:40px;height:40px;background:white;border:1px solid #d7e5fb;border-radius:50%;color:#234b8e;cursor:pointer}
+#du-an .carousel-controls button:not(:disabled):hover{background:#eaf2ff}
+#du-an .carousel-controls button:focus-visible{outline:2px solid #245bff;outline-offset:2px}
+#du-an .carousel-controls button:disabled{opacity:.38;cursor:default}
+@media(max-width:900px){#du-an .bento-carousel .bento-secondary>.work-card{flex-basis:calc((100% - 12px)/2)}}
+</style><style>
+
+#du-an .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:clamp(13px,1.6vw,24px)}
+#du-an .brand-panel{min-width:0;background:#fff;border:1px solid #dce6f8;border-radius:18px;padding:clamp(12px,1.25vw,22px);box-shadow:0 8px 28px -24px #293d66;overflow:hidden}
+#du-an .brand-panel[hidden],#du-an .brand-extra[hidden],#du-an #more-brands[hidden]{display:none!important}
+#du-an .brand-kind{margin:0 0 12px;font-size:clamp(11px,.99vw,14px);color:#63708a;line-height:1.4;font-weight:500}
+#du-an .brand-mosaic{display:grid;grid-template-columns:1.62fr 1fr;grid-template-rows:1fr 1fr;gap:10px;align-items:stretch}
+#du-an .brand-mosaic .lead{grid-column:1;grid-row:1/span 2}
+#du-an .brand-mosaic .work-card{min-width:0;min-height:0;margin:0;position:relative}
+#du-an .brand-mosaic .lead .work-frame{height:auto;aspect-ratio:9/16}
+#du-an .brand-mosaic .work-card:not(.lead) .work-frame{position:absolute;height:100%;aspect-ratio:auto}
+#du-an .brand-mosaic.n1{grid-template-columns:1fr;grid-template-rows:auto}
+#du-an .brand-mosaic.n1 .lead{grid-row:auto;max-width:66%;justify-self:center;width:100%}
+#du-an .brand-mosaic.n2{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+#du-an .brand-mosaic.n2 .lead{grid-row:auto}
+#du-an .brand-mosaic.n2 .work-card .work-frame{position:relative;aspect-ratio:9/16;height:auto}
+#du-an .brand-extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+#du-an .work-frame{border-radius:12px;box-shadow:none}
+#du-an .work-frame .work-play{top:8px;right:8px;bottom:auto;left:auto;width:clamp(22px,2.2vw,32px);background:#0b1b4b9e;border:1px solid #ffffff70;box-shadow:none}
+#du-an .work-frame::after{background:linear-gradient(180deg,#0a193933,transparent 35%);box-shadow:inset 0 0 0 1px #14234110}
+#du-an .brand-more{margin-top:12px;color:#315bd6;background:transparent;border:0;font-weight:700;font-size:13px;padding:4px 0;cursor:pointer}
+#du-an .brand-more:hover{text-decoration:underline}
+#du-an .gallery-more{text-align:center;margin-top:24px}
+#du-an #more-brands{border:1px solid #29416b;color:#172a47;background:transparent;border-radius:999px;padding:12px 22px;font-weight:700;cursor:pointer}
+#du-an #more-brands:hover{background:#e8efff}
+#du-an .gallery:has(.brand-panel[hidden]):has(.brand-panel:not([hidden]):only-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+#du-an .video-filters{gap:8px}
+#du-an .video-filters button[aria-pressed="true"]{background:#101b31;color:#fff}
+@media(max-width:900px){#du-an .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#du-an .gallery{grid-template-columns:1fr}#du-an .brand-panel{padding:14px}#du-an .brand-mosaic{gap:9px}#du-an .brand-extra{gap:9px}}
+
+</style>
+<style>#du-an .gallery.single-brand{grid-template-columns:minmax(0,680px)}#du-an .gallery.single-brand .brand-mosaic{max-width:460px}#du-an .gallery.single-brand .brand-extra{grid-template-columns:repeat(3,minmax(0,1fr));max-width:680px}</style><style>#du-an .work-frame[data-video="demo-asia-sky-05"] :is(.work-poster,.preview-clip){object-fit:contain;background:#811117}</style></head>
+<body id="top">
+<header><nav class="wrap" aria-label="Điều hướng chính"><a class="logo" href="#top" aria-label="Hoàng Ánh Dương · Portfolio"><svg class="sig" viewBox="0 0 103 38" fill="currentColor" aria-hidden="true"><path d="M10 2h10l-4 13h10l4-13h10L30 36H20l4-13H14l-4 13H0zM33 36 54 2h10l3 34H57l-1-7h-8l4-7h4l-.7-8L43 36z"/><path fill-rule="evenodd" d="M69 36 79 2h9c11 0 17 6 14 17S92 36 81 36zm13-9c5 0 9-3 10.3-8.2C93.8 13 91.7 11 86 11z"/></svg><span>Portfolio</span></a>
+<div class="links" id="navigation"><a href="#top" aria-current="location">Giới thiệu</a><a href="#du-an">Dự án</a><a href="#kenh">Kênh đồng hành</a></div>
+<a class="btn cv-download" href="CV-Hoang-Anh-Duong.pdf" download="CV-Hoang-Anh-Duong.pdf" type="application/pdf" aria-label="Tải CV dạng PDF" title="Tải CV (PDF, 1,26 MB)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Tải CV</a>
+<a class="contact-top btn" href="#lien-he">Liên hệ <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><button type="button" aria-expanded="false" aria-label="Menu" aria-controls="navigation" class="hamburger"><span></span><span></span></button></nav><span class="reading" aria-hidden="true"></span></header>
+<main>
+<section class="cover" aria-labelledby="name">
+<div class="sky" aria-hidden="true"><div class="spot"></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 680" preserveAspectRatio="none">
+<defs>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="630" y1="674" x2="1590" y2="211">
+<stop stop-color="#eaefff" stop-opacity="0"/><stop offset=".26" stop-color="#b6ccff"/><stop offset=".54" stop-color="#466afc"/><stop offset=".79" stop-color="#204fff"/><stop offset="1" stop-color="#83ceff"/>
+</linearGradient>
+<linearGradient id="soft" x1="0" x2=".06" y1="0" y2="1">
+<stop stop-color="#f8fdff"/><stop offset=".23" stop-color="#b6eaff" stop-opacity=".7"/><stop offset=".7" stop-color="#5195ff" stop-opacity=".12"/><stop offset="1" stop-color="#405eff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="silk" x1=".18" y1=".9" x2=".99" y2=".08">
+<stop stop-color="#fbfdff" stop-opacity="0"/><stop offset=".32" stop-color="#e4f7ff"/><stop offset=".63" stop-color="#9acbff"/><stop offset=".86" stop-color="#e2f6ff"/><stop offset="1" stop-color="#edf5ff" stop-opacity=".2"/>
+</linearGradient>
+<linearGradient id="wash" x1="0" x2=".04" y1="0" y2="1">
+<stop stop-color="#a0ccff" stop-opacity="0"/><stop offset=".58" stop-color="#a0ccff" stop-opacity=".05"/><stop offset="1" stop-color="#f8fcff" stop-opacity=".92"/>
+</linearGradient>
+<linearGradient id="haze" x1="0" x2=".92" y1=".5" y2=".12">
+<stop stop-color="#f3f8ff"/><stop offset=".6" stop-color="#5189ff"/><stop offset="1" stop-color="#87b2ff"/>
+</linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="26"/></filter>
+</defs>
+<path d="M350 760C1090 530 1280 -110 1740 108V770Z" fill="url(#haze)" opacity=".32" filter="url(#blur)"/>
+<g class="ribbons">
+<path d="M-60 590C470 882 765 534 1140 245S1560 56 1740 116C1520 115 1470 170 1210 394S410 870 -60 612Z" fill="url(#silk)" opacity=".65"/>
+<path d="M193 742C827 720 1141 57 1630 128L1730 820Z" fill="url(#flow)" opacity=".86"/>
+<path d="M400 758C1060 610 1190 18 1680 136C1190 55 1140 747 400 758" fill="url(#silk)"/>
+<path d="M420 739C1000 697 1200 120 1720 97C1180 42 1058 588 420 739" fill="url(#soft)" opacity=".88"/>
+<path d="M298 705C1200 723 1160 191 1700 146V750Z" fill="url(#flow)"/>
+<path d="M580 784C1110 600 1374 48 1740 159C1390 65 1230 636 580 784" fill="url(#silk)" opacity=".73"/>
+<path d="M480 700C1270 700 1270 241 1810 203V745Z" fill="url(#soft)" opacity=".76"/>
+<path d="M748 739C1250 680 1430 490 1690 257V735Z" fill="url(#silk)" opacity=".72"/>
+<g stroke="#fff" fill="none" opacity=".74">
+<path d="M-50 537Q380 872 996 294T1830 5"/>
+<path d="M360 726C1034 654 1150 29 1686 105"/>
+<path d="M647 742C1264 651 1223 125 1670 124"/>
+<path d="M450 720C1130 582 1240 -19 1700 106"/>
+<path d="M870 747C1237 575 1370 286 1750 204"/>
+</g></g>
+<path fill="url(#wash)" d="M0 0h1600v680H0z"/>
+</svg>
+</div>
+<div class="wrap hero">
+<div class="bio">
+<p class="role"><i aria-hidden="true"></i>Video Editor &amp; Designer</p>
+<h1 id="name"><i class="word">Hoàng</i> <i class="word">Ánh</i><br><span class="word">Dương.</span></h1>
+<div class="info"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Tuyên Quang</span><a href="mailto:hoangduong97.tq@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m4 7 8 6 8-6"></path></svg>hoangduong97.tq@gmail.com</a></div>
+<div class="buttons"><a class="btn primary" href="#du-an"><svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 3.3a1.4 1.4 0 0 1 2.1-1.2l11.1 6.7a1.4 1.4 0 0 1 0 2.4L6.1 17.9A1.4 1.4 0 0 1 4 16.7z"/></svg> Xem dự án</a><a class="btn outline" href="https://zalo.me/0345925937" target="_blank" rel="noopener noreferrer">Nhắn Zalo <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+</div>
+<div class="visual"><div class="camera"><div class="lens"><img alt="Chân dung Hoàng Ánh Dương" height="1024" src="images/duong.webp" srcset="images/duong-sm.webp 444w, images/duong.webp 722w" sizes="(max-width:730px) 55vw, 26vw" fetchpriority="high" width="722"/>
+<div class="focus" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="rec">REC</span><span class="code">00:00:00:00</span></div>
+</div></div><div class="timeline" aria-hidden="true">
+<div class="scale"></div><div class="shots"><span style="background-position:0% center"></span><span style="background-position:12.5% center"></span><span style="background-position:25% center"></span><span style="background-position:37.5% center"></span><span style="background-position:50% center"></span><span style="background-position:62.5% center"></span><span style="background-position:75% center"></span><span style="background-position:87.5% center"></span><span style="background-position:100% center"></span></div>
+<svg class="sound" viewBox="0 0 284 24" preserveAspectRatio="none"><path stroke="currentColor" stroke-width="1.25" stroke-linecap="round" d="M1 10.0v3.9M3 7.8v8.4M5 7.2v9.7M7 8.6v6.9M9 8.7v6.7M11 8.8v6.5M13 9.2v5.6M15 8.1v7.8M17 8.1v7.9M19 3.1v17.8M21 8.2v7.6M23 8.4v7.2M25 4.1v15.8M27 5.1v13.9M29 9.7v4.7M31 9.0v6.0M33 7.1v9.8M35 9.2v5.5M37 8.5v7.0M39 8.0v7.9M41 7.7v8.6M43 9.9v4.3M45 6.0v11.9M47 4.7v14.5M49 6.6v10.8M51 7.1v9.9M53 4.1v15.8M55 2.2v19.6M57 3.0v18.1M59 8.5v7.1M61 5.6v12.9M63 7.7v8.7M65 6.1v11.8M67 6.9v10.2M69 8.9v6.2M71 7.7v8.6M73 7.6v8.9M75 9.9v4.2M77 8.4v7.1M79 5.2v13.5M81 8.5v7.0M83 6.8v10.3M85 5.1v13.8M87 6.9v10.1M89 3.6v16.7M91 8.3v7.4M93 5.7v12.7M95 6.5v11.0M97 9.8v4.3M99 6.6v10.8M101 7.3v9.4M103 7.6v8.9M105 9.8v4.3M107 8.8v6.5M109 9.8v4.3M111 7.3v9.3M113 7.2v9.6M115 5.0v13.9M117 8.9v6.1M119 7.9v8.2M121 9.1v5.9M123 2.6v18.9M125 4.8v14.4M127 8.7v6.7M129 5.0v13.9M131 7.4v9.2M133 8.1v7.7M135 7.0v10.0M137 7.8v8.4M139 8.9v6.2M141 9.5v4.9M143 9.1v5.7M145 8.9v6.3M147 9.4v5.3M149 9.1v5.7M151 6.5v10.9M153 3.2v17.5M155 5.4v13.2M157 6.5v10.9M159 9.3v5.3M161 2.9v18.1M163 7.6v8.8M165 8.1v7.8M167 6.3v11.5M169 6.3v11.5M171 9.9v4.3M173 10.1v3.7M175 9.8v4.5M177 7.3v9.4M179 8.6v6.9M181 9.8v4.4M183 7.0v10.0M185 7.1v9.7M187 9.1v5.8M189 9.2v5.6M191 6.8v10.3M193 2.2v19.5M195 6.4v11.2M197 2.7v18.5M199 7.4v9.2M201 8.1v7.7M203 9.6v4.8M205 7.8v8.4M207 9.8v4.4M209 7.5v9.1M211 8.5v6.9M213 10.3v3.4M215 8.0v8.1M217 8.1v7.9M219 6.6v10.9M221 6.2v11.6M223 9.0v6.1M225 6.1v11.7M227 4.8v14.4M229 8.9v6.1M231 3.3v17.4M233 5.0v14.0M235 8.7v6.5M237 9.6v4.7M239 8.4v7.2M241 8.0v8.0M243 8.4v7.3M245 10.1v3.9M247 8.5v6.9M249 8.4v7.2M251 9.5v5.0M253 7.6v8.7M255 6.3v11.3M257 5.1v13.8M259 8.9v6.3M261 9.0v5.9M263 4.2v15.6M265 2.3v19.4M267 5.8v12.4M269 4.2v15.6M271 7.9v8.3M273 9.4v5.3M275 7.6v8.8M277 9.4v5.2M279 7.8v8.5M281 8.1v7.7M283 10.2v3.6"/></svg>
+<div class="head"></div></div></div>
+</div></section>
+<div class="tools"><div class="wrap"><ul aria-label="Phần mềm dựng và thiết kế" class="intro-tools"><li title="After Effects"><span aria-hidden="true" class="tile ae">Ae</span><span>After Effects</span></li><li title="Premiere Pro"><span aria-hidden="true" class="tile pr">Pr</span><span>Premiere Pro</span></li><li title="CapCut"><span aria-hidden="true" class="tile cc"><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M8 31 40 15M8 17l32 16M8 17v-4a3 3 0 0 1 3-3h23l6 5M8 31v4a3 3 0 0 0 3 3h23l6-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path></svg></span><span>CapCut</span></li><li title="Final Cut Pro"><span aria-hidden="true" class="tile fc"><svg aria-hidden="true" viewBox="0 0 48 48"><defs><linearGradient id="fc"><stop stop-color="#fbbb38"></stop><stop offset=".29" stop-color="#ef62a3"></stop><stop offset=".54" stop-color="#8c7dff"></stop><stop offset=".77" stop-color="#5fd9ff"></stop><stop offset="1" stop-color="#6be9b0"></stop></linearGradient></defs><rect fill="url(#fc)" height="23" rx="5" width="38" x="5" y="19"></rect><path d="M5 18 42 12l-1-5a2 2 0 0 0-3-2L6 10a3 3 0 0 0-2 3z" fill="#f5f7ff"></path><path d="m12 10 5 6m6-8 5 6m6-8 5 6" stroke="#1c274a" stroke-width="4"></path><path d="m21 25 9 6-9 6z" fill="#10204d"></path></svg></span><span>Final Cut Pro</span></li><li title="Photoshop"><span aria-hidden="true" class="tile ps">Ps</span><span>Photoshop</span></li><li title="Illustrator"><span aria-hidden="true" class="tile ai">Ai</span><span>Illustrator</span></li></ul></div></div>
+<section class="wrap projects" id="du-an" aria-labelledby="works"><div class="heading"><h2 id="works">Video <em>mẫu</em></h2><span class="rule" aria-hidden="true"></span></div><div class="video-filters" role="group" aria-label="Lọc video theo lĩnh vực"><button type="button" data-filter="all" aria-controls="reels" aria-pressed="true">Tất cả</button><button type="button" data-filter="medical" aria-controls="reels" aria-pressed="false">Y tế</button><button type="button" data-filter="expert" aria-controls="reels" aria-pressed="false">Chuyên gia</button><button type="button" data-filter="fnb" aria-controls="reels" aria-pressed="false">F&B</button><button type="button" data-filter="product" aria-controls="reels" aria-pressed="false">Sản phẩm</button><button type="button" data-filter="service" aria-controls="reels" aria-pressed="false">Dịch vụ</button></div><div class="gallery" id="reels"><section class="brand-panel" data-section="quang-khoi" data-category="medical" aria-label="Quang Khởi"><p class="brand-kind">Y tế · Giới thiệu dịch vụ</p><div class="brand-mosaic n3"><article class="work-card lead" data-group="quang-khoi" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Công nghệ hiện đại" data-title="Công nghệ hiện đại" data-video="demo-quang-khoi-01" data-local-video="clips/demo-quang-khoi-01-full.mp4" data-src="clips/demo-quang-khoi-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-quang-khoi-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="quang-khoi" data-reveal-step="1"><button type="button" class="work-frame" aria-label="Phát Chẩn đoán hình ảnh" data-title="Chẩn đoán hình ảnh" data-video="demo-quang-khoi-02" data-local-video="clips/demo-quang-khoi-02-full.mp4" data-src="clips/demo-quang-khoi-02-full.mp4"><img class="work-poster" alt="" data-full="images/demo-quang-khoi-02.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="quang-khoi" data-reveal-step="2"><button type="button" class="work-frame" aria-label="Phát Hệ thống CT" data-title="Hệ thống CT" data-video="demo-quang-khoi-03" data-local-video="clips/demo-quang-khoi-03-full.mp4" data-src="clips/demo-quang-khoi-03-full.mp4"><img class="work-poster" alt="" data-full="images/demo-quang-khoi-03.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden><article class="work-card" data-group="quang-khoi" data-reveal-step="3"><button type="button" class="work-frame" aria-label="Phát Phục hồi chức năng" data-title="Phục hồi chức năng" data-video="demo-quang-khoi-04" data-local-video="clips/demo-quang-khoi-04-full.mp4" data-src="clips/demo-quang-khoi-04-full.mp4"><img class="work-poster" alt="" data-full="images/demo-quang-khoi-04.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><button type="button" class="brand-more" aria-expanded="false">Xem thêm <span aria-hidden="true">→</span></button></section><section class="brand-panel" data-section="bs-hieu" data-category="expert" aria-label="Bác sĩ Hiếu"><p class="brand-kind">Chuyên gia · Talking-head</p><div class="brand-mosaic n3"><article class="work-card lead" data-group="chuyen-gia" data-reveal-step="0">
+<button aria-label="Phát Nám tuổi U50: chọn bộ dưỡng thế nào?" class="work-frame" data-brand="Dr. Hiếu Aesthetic" data-title="Nám tuổi U50: chọn bộ dưỡng thế nào?" data-video="1OgBMfEXLAs-O1VgkxzLe9vEpElsSzu1k" data-src="clips/preview-01.mp4" type="button"><img alt="" class="work-poster" id="poster-0" data-full="images/cover-01.webp" sizes="(max-width: 900px) 58vw, (max-width: 1450px) 25vw, 330px" width="600" height="1067" decoding="async"/>
+<span aria-hidden="true" class="playline"><i></i></span><span aria-hidden="true" class="work-play"><svg height="20" viewBox="0 0 24 24" width="20"><path d="M8 5v14l12-7z" fill="currentColor"></path></svg></span>
+</button>
+</article><article class="work-card" data-group="chuyen-gia" data-reveal-step="4">
+<button aria-label="Phát Tuổi U50: dưỡng sáng da khi không có nám" class="work-frame" data-brand="Dr. Hiếu Aesthetic" data-title="Tuổi U50: dưỡng sáng da khi không có nám" data-video="1CSHz0PJ7qWZ5p4lSrnmmoa1iDIgpqBsB" data-src="clips/preview-13.mp4" type="button"><img alt="" class="work-poster" id="poster-1" data-full="images/cover-13.webp" sizes="(max-width: 900px) 44vw, (max-width: 1450px) 16vw, 224px" width="600" height="1067" decoding="async"/>
+<span aria-hidden="true" class="playline"><i></i></span><span aria-hidden="true" class="work-play"><svg height="20" viewBox="0 0 24 24" width="20"><path d="M8 5v14l12-7z" fill="currentColor"></path></svg></span>
+</button>
+</article><article class="work-card" data-group="chuyen-gia" data-reveal-step="5">
+<button aria-label="Phát Da đẹp thì phải dưỡng" class="work-frame" data-brand="Dr. Hiếu Aesthetic" data-title="Da đẹp thì phải dưỡng" data-video="1cXJv3AWbod3sbtAocAh2ID2G6ME62zFh" data-src="clips/preview-07.mp4" type="button"><img alt="" class="work-poster" id="poster-2" data-full="images/cover-07.webp" sizes="(max-width: 900px) 44vw, (max-width: 1450px) 16vw, 224px" width="600" height="1067" decoding="async"/>
+<span aria-hidden="true" class="playline"><i></i></span><span aria-hidden="true" class="work-play"><svg height="20" viewBox="0 0 24 24" width="20"><path d="M8 5v14l12-7z" fill="currentColor"></path></svg></span>
+</button>
+</article></div><div class="brand-extra" hidden></div></section><section class="brand-panel" data-section="k-jeju" data-category="fnb" aria-label="K-Jeju"><p class="brand-kind">F&amp;B · Storytelling</p><div class="brand-mosaic n3"><article class="work-card lead" data-group="k-jeju" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Review gà Hàn và quà tặng" data-title="Review gà Hàn và quà tặng" data-video="demo-k-jeju-01" data-local-video="clips/demo-k-jeju-01-full.mp4" data-src="clips/demo-k-jeju-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-k-jeju-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="k-jeju" data-reveal-step="1"><button type="button" class="work-frame" aria-label="Phát Set gà khổng lồ 3 vị" data-title="Set gà khổng lồ 3 vị" data-video="demo-k-jeju-02" data-local-video="clips/demo-k-jeju-02-full.mp4" data-src="clips/demo-k-jeju-02-full.mp4"><img class="work-poster" alt="" data-full="images/demo-k-jeju-02.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="k-jeju" data-reveal-step="2"><button type="button" class="work-frame" aria-label="Phát Giao ngon tận nơi" data-title="Giao ngon tận nơi" data-video="demo-k-jeju-03" data-local-video="clips/demo-k-jeju-03-full.mp4" data-src="clips/demo-k-jeju-03-full.mp4"><img class="work-poster" alt="" data-full="images/demo-k-jeju-03.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden><article class="work-card" data-group="k-jeju" data-reveal-step="3"><button type="button" class="work-frame" aria-label="Phát Video mẫu 04" data-title="Video mẫu 04" data-video="demo-k-jeju-04" data-local-video="clips/demo-k-jeju-04-full.mp4" data-src="clips/demo-k-jeju-04-full.mp4"><img class="work-poster" alt="" data-full="images/demo-k-jeju-04.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="k-jeju" data-reveal-step="4"><button type="button" class="work-frame" aria-label="Phát Video mẫu 05" data-title="Video mẫu 05" data-video="demo-k-jeju-05" data-local-video="clips/demo-k-jeju-05-full.mp4" data-src="clips/demo-k-jeju-05-full.mp4"><img class="work-poster" alt="" data-full="images/demo-k-jeju-05.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><button type="button" class="brand-more" aria-expanded="false">Xem thêm <span aria-hidden="true">→</span></button></section><section class="brand-panel" data-section="veda" data-category="product" aria-label="Veda Derma+"><p class="brand-kind">Da liễu · Commercial</p><div class="brand-mosaic n2"><article class="work-card lead" data-group="veda" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Câu chuyện thương hiệu" data-title="Câu chuyện thương hiệu" data-video="demo-veda-01" data-local-video="clips/demo-veda-01-full.mp4" data-src="clips/demo-veda-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-veda-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="veda" data-reveal-step="1"><button type="button" class="work-frame" aria-label="Phát Chia sẻ chuyên gia" data-title="Chia sẻ chuyên gia" data-video="demo-veda-02" data-local-video="clips/demo-veda-02-full.mp4" data-src="clips/demo-veda-02-full.mp4"><img class="work-poster" alt="" data-full="images/demo-veda-02.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden></div></section><section class="brand-panel" data-section="la-clarte" data-category="fnb" aria-label="La Clarté"><p class="brand-kind">F&amp;B · Storytelling</p><div class="brand-mosaic n3"><article class="work-card lead" data-group="la-clarte" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Khai trương mùa Giáng sinh" data-title="Khai trương mùa Giáng sinh" data-video="demo-la-clarte-01" data-local-video="clips/demo-la-clarte-01-full.mp4" data-src="clips/demo-la-clarte-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-la-clarte-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="la-clarte" data-reveal-step="1"><button type="button" class="work-frame" aria-label="Phát Không gian và cảm hứng" data-title="Không gian và cảm hứng" data-video="demo-la-clarte-02" data-local-video="clips/demo-la-clarte-02-full.mp4" data-src="clips/demo-la-clarte-02-full.mp4"><img class="work-poster" alt="" data-full="images/demo-la-clarte-02.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="la-clarte" data-reveal-step="2"><button type="button" class="work-frame" aria-label="Phát Trải nghiệm tại quán" data-title="Trải nghiệm tại quán" data-video="demo-la-clarte-03" data-local-video="clips/demo-la-clarte-03-full.mp4" data-src="clips/demo-la-clarte-03-full.mp4"><img class="work-poster" alt="" data-full="images/demo-la-clarte-03.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden></div></section><section class="brand-panel" data-section="hai-trieu" data-category="product" aria-label="Hải Triều"><p class="brand-kind">Sản phẩm · Commercial</p><div class="brand-mosaic n1"><article class="work-card lead" data-group="hai-trieu" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Video mẫu" data-title="Video mẫu" data-video="demo-hai-trieu-01" data-local-video="clips/demo-hai-trieu-01-full.mp4" data-src="clips/demo-hai-trieu-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-hai-trieu-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden></div></section><section class="brand-panel" data-section="felota" data-category="fnb" aria-label="Felota"><p class="brand-kind">F&amp;B · Storytelling</p><div class="brand-mosaic n3"><article class="work-card lead" data-group="felota" data-reveal-step="3"><button type="button" class="work-frame" aria-label="Phát Video mẫu 01" data-title="Video mẫu 01" data-video="demo-felota-04" data-local-video="clips/demo-felota-04-full.mp4" data-src="clips/demo-felota-04-full.mp4"><img class="work-poster" alt="" data-full="images/demo-felota-04.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="felota" data-reveal-step="4"><button type="button" class="work-frame" aria-label="Phát Video mẫu 02" data-title="Video mẫu 02" data-video="demo-felota-05" data-local-video="clips/demo-felota-05-full.mp4" data-src="clips/demo-felota-05-full.mp4"><img class="work-poster" alt="" data-full="images/demo-felota-05.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="felota" data-reveal-step="5"><button type="button" class="work-frame" aria-label="Phát Video mẫu 03" data-title="Video mẫu 03" data-video="demo-felota-06" data-local-video="clips/demo-felota-06-full.mp4" data-src="clips/demo-felota-06-full.mp4"><img class="work-poster" alt="" data-full="images/demo-felota-06.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden><article class="work-card" data-group="felota" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Sinh nhật nàng" data-title="Sinh nhật nàng" data-video="demo-felota-01" data-local-video="clips/demo-felota-01-full.mp4" data-src="clips/demo-felota-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-felota-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="felota" data-reveal-step="1"><button type="button" class="work-frame" aria-label="Phát Thứ 3 đi date" data-title="Thứ 3 đi date" data-video="demo-felota-02" data-local-video="clips/demo-felota-02-full.mp4" data-src="clips/demo-felota-02-full.mp4"><img class="work-poster" alt="" data-full="images/demo-felota-02.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="felota" data-reveal-step="2"><button type="button" class="work-frame" aria-label="Phát Noel đặt bàn sớm" data-title="Noel đặt bàn sớm" data-video="demo-felota-03" data-local-video="clips/demo-felota-03-full.mp4" data-src="clips/demo-felota-03-full.mp4"><img class="work-poster" alt="" data-full="images/demo-felota-03.jpg" width="720" height="1280" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><button type="button" class="brand-more" aria-expanded="false">Xem thêm <span aria-hidden="true">→</span></button></section><section class="brand-panel" data-section="asia-sky" data-category="fnb" aria-label="Asia Sky"><p class="brand-kind">F&amp;B · Commercial</p><div class="brand-mosaic n3"><article class="work-card lead" data-group="asia-sky" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Giáng sinh ở Berliner Ecke" data-title="Giáng sinh ở Berliner Ecke" data-video="demo-asia-sky-01" data-local-video="clips/demo-asia-sky-01-full.mp4" data-src="clips/demo-asia-sky-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-asia-sky-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="asia-sky" data-reveal-step="1"><button type="button" class="work-frame" aria-label="Phát Hẹn nhau tầng ba" data-title="Hẹn nhau tầng ba" data-video="demo-asia-sky-02" data-local-video="clips/demo-asia-sky-02-full.mp4" data-src="clips/demo-asia-sky-02-full.mp4"><img class="work-poster" alt="" data-full="images/demo-asia-sky-02.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="asia-sky" data-reveal-step="2"><button type="button" class="work-frame" aria-label="Phát Không gian Berliner Ecke" data-title="Không gian Berliner Ecke" data-video="demo-asia-sky-03" data-local-video="clips/demo-asia-sky-03-full.mp4" data-src="clips/demo-asia-sky-03-full.mp4"><img class="work-poster" alt="" data-full="images/demo-asia-sky-03.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden><article class="work-card" data-group="asia-sky" data-reveal-step="3"><button type="button" class="work-frame" aria-label="Phát Bộ sưu tập quà Tết" data-title="Bộ sưu tập quà Tết" data-video="demo-asia-sky-04" data-local-video="clips/demo-asia-sky-04-full.mp4" data-src="clips/demo-asia-sky-04-full.mp4"><img class="work-poster" alt="" data-full="images/demo-asia-sky-04.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="asia-sky" data-reveal-step="4"><button type="button" class="work-frame" aria-label="Phát Phiên bản màn hình LED" data-title="Phiên bản màn hình LED" data-video="demo-asia-sky-05" data-local-video="clips/demo-asia-sky-05-full.mp4" data-src="clips/demo-asia-sky-05-full.mp4"><img class="work-poster" alt="" data-full="images/demo-asia-sky-05.jpg" width="1080" height="2520" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="asia-sky" data-reveal-step="5"><button type="button" class="work-frame" aria-label="Phát Phiên bản mạng xã hội" data-title="Phiên bản mạng xã hội" data-video="demo-asia-sky-06" data-local-video="clips/demo-asia-sky-06-full.mp4" data-src="clips/demo-asia-sky-06-full.mp4"><img class="work-poster" alt="" data-full="images/demo-asia-sky-06.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><button type="button" class="brand-more" aria-expanded="false">Xem thêm <span aria-hidden="true">→</span></button></section><section class="brand-panel" data-section="paj" data-category="product" aria-label="PAJ"><p class="brand-kind">Trang sức · Commercial</p><div class="brand-mosaic n3"><article class="work-card lead" data-group="paj" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Video mẫu 01" data-title="Video mẫu 01" data-video="demo-paj-01" data-local-video="clips/demo-paj-01-full.mp4" data-src="clips/demo-paj-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-paj-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="paj" data-reveal-step="1"><button type="button" class="work-frame" aria-label="Phát Video mẫu 02" data-title="Video mẫu 02" data-video="demo-paj-02" data-local-video="clips/demo-paj-02-full.mp4" data-src="clips/demo-paj-02-full.mp4"><img class="work-poster" alt="" data-full="images/demo-paj-02.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="paj" data-reveal-step="2"><button type="button" class="work-frame" aria-label="Phát Video mẫu 03" data-title="Video mẫu 03" data-video="demo-paj-03" data-local-video="clips/demo-paj-03-full.mp4" data-src="clips/demo-paj-03-full.mp4"><img class="work-poster" alt="" data-full="images/demo-paj-03.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden></div></section><section class="brand-panel" data-section="ben-xe" data-category="service" aria-label="Bến xe Hà Nội"><p class="brand-kind">Dịch vụ · Motion graphics</p><div class="brand-mosaic n2"><article class="work-card lead" data-group="ben-xe" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Mua vé xe" data-title="Mua vé xe" data-video="demo-ben-xe-01" data-local-video="clips/demo-ben-xe-01-full.mp4" data-src="clips/demo-ben-xe-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-ben-xe-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="ben-xe" data-reveal-step="1"><button type="button" class="work-frame" aria-label="Phát Checklist về quê" data-title="Checklist về quê" data-video="demo-ben-xe-02" data-local-video="clips/demo-ben-xe-02-full.mp4" data-src="clips/demo-ben-xe-02-full.mp4"><img class="work-poster" alt="" data-full="images/demo-ben-xe-02.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden></div></section><section class="brand-panel" data-section="vkv" data-category="product" aria-label="VKV"><p class="brand-kind">Sản phẩm · Commercial</p><div class="brand-mosaic n3"><article class="work-card lead" data-group="vkv" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Video mẫu 01" data-title="Video mẫu 01" data-video="demo-vkv-01" data-local-video="clips/demo-vkv-01-full.mp4" data-src="clips/demo-vkv-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-vkv-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="vkv" data-reveal-step="1"><button type="button" class="work-frame" aria-label="Phát Video mẫu 02" data-title="Video mẫu 02" data-video="demo-vkv-02" data-local-video="clips/demo-vkv-02-full.mp4" data-src="clips/demo-vkv-02-full.mp4"><img class="work-poster" alt="" data-full="images/demo-vkv-02.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="vkv" data-reveal-step="2"><button type="button" class="work-frame" aria-label="Phát Video mẫu 03" data-title="Video mẫu 03" data-video="demo-vkv-03" data-local-video="clips/demo-vkv-03-full.mp4" data-src="clips/demo-vkv-03-full.mp4"><img class="work-poster" alt="" data-full="images/demo-vkv-03.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden></div></section><section class="brand-panel" data-section="pyhome" data-category="service" aria-label="PyHome"><p class="brand-kind">Nội thất · Storytelling</p><div class="brand-mosaic n1"><article class="work-card lead" data-group="pyhome" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Video mẫu" data-title="Video mẫu" data-video="demo-pyhome-01" data-local-video="clips/demo-pyhome-01-full.mp4" data-src="clips/demo-pyhome-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-pyhome-01.jpg" width="1080" height="1920" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden></div></section><section class="brand-panel" data-section="khac" data-category="service" aria-label="Dự án khác"><p class="brand-kind">Talking-head · Dịch vụ</p><div class="brand-mosaic n2"><article class="work-card lead" data-group="khac" data-reveal-step="0"><button type="button" class="work-frame" aria-label="Phát Giới thiệu dịch vụ di trú" data-title="Giới thiệu dịch vụ di trú" data-video="demo-khac-01" data-local-video="clips/demo-khac-01-full.mp4" data-src="clips/demo-khac-01-full.mp4"><img class="work-poster" alt="" data-full="images/demo-khac-01.jpg" width="720" height="1280" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article><article class="work-card" data-group="khac" data-reveal-step="1"><button type="button" class="work-frame" aria-label="Phát Hai nguyên nhân gây sụp mí" data-title="Hai nguyên nhân gây sụp mí" data-video="demo-khac-02" data-local-video="clips/demo-khac-02-full.mp4" data-src="clips/demo-khac-02-full.mp4"><img class="work-poster" alt="" data-full="images/demo-khac-02.jpg" width="1080" height="1918" decoding="async"><span aria-hidden="true" class="playline"><i></i></span><span class="work-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l12-7z" fill="currentColor"/></svg></span></button></article></div><div class="brand-extra" hidden></div></section><section class="brand-panel" data-section="bs-thang" data-category="expert" aria-label="Bác sĩ Thắng"><p class="brand-kind">Chuyên gia · Talking-head</p><div class="brand-mosaic n1"><article class="work-card lead" data-group="dr-thang" data-reveal-step="2">
+<button aria-label="Phát Mẹ có cần ăn nhiều để có nhiều sữa?" class="work-frame" data-brand="Bác sĩ Thắng" data-title="Mẹ có cần ăn nhiều để có nhiều sữa?" data-video="drthang-7532070995184700680" data-local-video="clips/drthang-full.mp4" data-src="clips/drthang-hover-v36.mp4" type="button"><img alt="" class="work-poster" id="poster-drthang-7532070995184700680" data-full="images/drthang-cover-v36.jpg" sizes="(max-width: 900px) 44vw, (max-width: 1450px) 16vw, 224px" width="540" height="960" decoding="async"/>
+<span aria-hidden="true" class="playline"><i></i></span><span aria-hidden="true" class="work-play"><svg height="20" viewBox="0 0 24 24" width="20"><path d="M8 5v14l12-7z" fill="currentColor"></path></svg></span>
+</button>
+</article></div><div class="brand-extra" hidden></div></section></div><div class="gallery-more"><button type="button" id="more-brands" aria-expanded="false">Xem thêm các video đã thực hiện</button></div></section>
+<section class="channels" id="kenh" aria-labelledby="channels"><div class="wrap">
+<div class="heading"><h2 id="channels">Kênh đã <em>đồng hành</em></h2><span class="rule"></span></div>
+<div class="channel-links"><a data-reveal-step="0" href="https://www.facebook.com/Drhieu.Aesthetic" rel="noopener noreferrer" target="_blank"><span class="channel-photo"><img alt="" data-full="images/channel-1.webp" width="800" height="296" decoding="async"/></span><span><strong>Lương Trung Hiếu</strong><small>Da liễu &amp; thẩm mỹ</small></span><svg aria-hidden="true" class="channel-arrow" height="17" viewBox="0 0 20 20" width="17"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a><a data-reveal-step="1" href="https://www.facebook.com/dr.thang.vn" rel="noopener noreferrer" target="_blank"><span class="channel-photo"><img alt="" data-full="images/channel-2.webp" width="800" height="296" decoding="async"/></span><span><strong>Thạc sĩ Vũ Công Thắng</strong><small>Nhi khoa · mẹ và bé</small></span><svg aria-hidden="true" class="channel-arrow" height="17" viewBox="0 0 20 20" width="17"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a><a data-reveal-step="2" href="https://www.facebook.com/bacsibinh.sankhoa" rel="noopener noreferrer" target="_blank"><span class="channel-photo"><img alt="" data-full="images/channel-3.webp" width="800" height="296" decoding="async"/></span><span><strong>Ths Nguyễn Vũ Bình</strong><small>Sản phụ khoa · hỏi đáp</small></span><svg aria-hidden="true" class="channel-arrow" height="17" viewBox="0 0 20 20" width="17"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a><a data-reveal-step="3" href="https://www.facebook.com/DongyTueYDuong" rel="noopener noreferrer" target="_blank"><span class="channel-photo"><img alt="" data-full="images/channel-4.webp" width="800" height="296" decoding="async"/></span><span><strong>Tuệ Y Đường</strong><small>Y học cổ truyền · dưỡng sinh</small></span><svg aria-hidden="true" class="channel-arrow" height="17" viewBox="0 0 20 20" width="17"><path d="M5 15 15 5M7 5h8v8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a></div><p class="more">Và nhiều kênh khác</p>
+</div></section>
+<div class="strip"><ul aria-label="Thế mạnh" class="mono ticker-track"><li>Talking-head &amp; video chuyên gia</li><li>TikTok / Reels / Shorts</li><li>Video thương hiệu</li><li>YouTube dài</li><li>Thumbnail &amp; thiết kế ảnh</li><li>AI trong hậu kỳ</li></ul><ul aria-hidden="true" class="mono ticker-track"><li>Talking-head &amp; video chuyên gia</li><li>TikTok / Reels / Shorts</li><li>Video thương hiệu</li><li>YouTube dài</li><li>Thumbnail &amp; thiết kế ảnh</li><li>AI trong hậu kỳ</li></ul></div>
+<section class="contact" id="lien-he" aria-labelledby="contact"><svg class="end-art" viewBox="0 0 1440 410" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="streak" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#2dedff" stop-opacity=".54"/><stop offset=".37" stop-color="#779aff" stop-opacity=".15"/><stop offset=".54" stop-color="#8bcdff" stop-opacity=".02"/><stop offset="1" stop-color="#42e2ff" stop-opacity=".7"/></linearGradient>
+<path id="strand" d="M-40 40 C180 30 190 370 438 376 S719 300 958 317 S1340 342 1480 -32" vector-effect="non-scaling-stroke"/>
+</defs><g fill="none" stroke="url(#streak)" stroke-width=".95"><use href="#strand" transform="translate(720 210) rotate(-5.59) translate(-720 -210) translate(0 -26)"/><use href="#strand" transform="translate(720 210) rotate(-5.16) translate(-720 -210) translate(0 -24)"/><use href="#strand" transform="translate(720 210) rotate(-4.73) translate(-720 -210) translate(0 -22)"/><use href="#strand" transform="translate(720 210) rotate(-4.30) translate(-720 -210) translate(0 -20)"/><use href="#strand" transform="translate(720 210) rotate(-3.87) translate(-720 -210) translate(0 -18)"/><use href="#strand" transform="translate(720 210) rotate(-3.44) translate(-720 -210) translate(0 -16)"/><use href="#strand" transform="translate(720 210) rotate(-3.01) translate(-720 -210) translate(0 -14)"/><use href="#strand" transform="translate(720 210) rotate(-2.58) translate(-720 -210) translate(0 -12)"/><use href="#strand" transform="translate(720 210) rotate(-2.15) translate(-720 -210) translate(0 -10)"/><use href="#strand" transform="translate(720 210) rotate(-1.72) translate(-720 -210) translate(0 -8)"/><use href="#strand" transform="translate(720 210) rotate(-1.29) translate(-720 -210) translate(0 -6)"/><use href="#strand" transform="translate(720 210) rotate(-0.86) translate(-720 -210) translate(0 -4)"/><use href="#strand" transform="translate(720 210) rotate(-0.43) translate(-720 -210) translate(0 -2)"/><use href="#strand" transform="translate(720 210) rotate(0.00) translate(-720 -210) translate(0 0)"/><use href="#strand" transform="translate(720 210) rotate(0.43) translate(-720 -210) translate(0 2)"/><use href="#strand" transform="translate(720 210) rotate(0.86) translate(-720 -210) translate(0 4)"/><use href="#strand" transform="translate(720 210) rotate(1.29) translate(-720 -210) translate(0 6)"/><use href="#strand" transform="translate(720 210) rotate(1.72) translate(-720 -210) translate(0 8)"/><use href="#strand" transform="translate(720 210) rotate(2.15) translate(-720 -210) translate(0 10)"/><use href="#strand" transform="translate(720 210) rotate(2.58) translate(-720 -210) translate(0 12)"/><use href="#strand" transform="translate(720 210) rotate(3.01) translate(-720 -210) translate(0 14)"/><use href="#strand" transform="translate(720 210) rotate(3.44) translate(-720 -210) translate(0 16)"/><use href="#strand" transform="translate(720 210) rotate(3.87) translate(-720 -210) translate(0 18)"/><use href="#strand" transform="translate(720 210) rotate(4.30) translate(-720 -210) translate(0 20)"/><use href="#strand" transform="translate(720 210) rotate(4.73) translate(-720 -210) translate(0 22)"/><use href="#strand" transform="translate(720 210) rotate(5.16) translate(-720 -210) translate(0 24)"/><use href="#strand" transform="translate(720 210) rotate(5.59) translate(-720 -210) translate(0 26)"/></g></svg><div class="wrap">
+<h2 id="contact">Liên hệ <span>với tôi</span></h2><div class="actions">
+<a class="btn white" href="https://zalo.me/0345925937" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="18"><path d="M20 11.5a8 8 0 0 1-8 8 8.8 8.8 0 0 1-3.2-.6L5 20l1-3.4a8 8 0 1 1 14-5.1Z"></path><path d="M9 11.5h6"></path></svg>Nhắn Zalo</a>
+<a class="btn outline" href="mailto:hoangduong97.tq@gmail.com"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="18"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m4 7 8 6 8-6"></path></svg>Gửi email</a>
+<a class="btn outline" href="tel:+84345925937"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" width="18"><path d="M7 3H4a1 1 0 0 0-1 1c0 9 8 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2c-3-1-6-4-7-7l2-2z"></path></svg>Gọi điện</a>
+</div>
+<div class="details"><a href="mailto:hoangduong97.tq@gmail.com"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m4 7 8 6 8-6"></path></svg>hoangduong97.tq@gmail.com</a><a href="tel:+84345925937"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3H4a1 1 0 0 0-1 1c0 9 8 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2c-3-1-6-4-7-7l2-2z"></path></svg>0345 925 937</a></div>
+</div></section></main>
+<footer><div class="wrap"><span>Hoàng Ánh Dương · Video Editor &amp; Designer</span><a href="#top" aria-label="Về đầu trang"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></div></footer>
+<dialog aria-labelledby="film-title"><div class="film-head"><h2 id="film-title"></h2><form method="dialog"><button class="close" aria-label="Đóng video"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form></div>
+<div class="film-screen"></div><div class="film-foot"><a class="source" target="_blank" rel="noopener noreferrer">Mở trên Google Drive <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+<button class="prev" aria-label="Video trước"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="next" aria-label="Video tiếp theo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></dialog>
+
+<script>(() => {
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+
+const code=$('.code');
+let start=performance.now(),timer;
+function timecode(){
+ const f=Math.floor((performance.now()-start)*.025);
+ code.textContent=[Math.floor(f/90000)%24,Math.floor(f/1500)%60,Math.floor(f/25)%60,f%25].map(v=>String(v).padStart(2,'0')).join(':');
+}
+function tick(){
+ clearInterval(timer);
+ if(!motion.matches&&!document.hidden&&code.getBoundingClientRect().bottom>0)timer=setInterval(timecode,80)
+}
+new IntersectionObserver(tick).observe(code);
+document.addEventListener('visibilitychange',tick);motion.addEventListener('change',tick);
+const links=$('.links'),menu=$('.hamburger');
+function nav(open){menu.setAttribute('aria-expanded',String(open));links.classList.toggle('open',open)}
+menu.addEventListener('click',()=>nav(!links.classList.contains('open')));
+document.addEventListener('click',e=>{if(!menu.contains(e.target))nav(false)});
+document.addEventListener('focusin',e=>{if(!e.target.closest('header'))nav(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){nav(false);menu.focus()}});
+const anchors=$$('.links a');
+function track(){
+ const active=$('#kenh').getBoundingClientRect().top<=135||window.innerHeight+scrollY>=document.body.scrollHeight-2?2:$('#du-an').getBoundingClientRect().top<=135?1:0;
+ anchors.forEach((a,i)=>{if(i===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+// Load artwork near the viewport. Video sources stay inactive until hover.
+const covers = new IntersectionObserver(entries=>{
+ for(const {target:img,isIntersecting} of entries){
+  if(!isIntersecting)continue;
+  covers.unobserve(img);
+  img.addEventListener('load',()=>img.classList.add('loaded'),{once:true});
+  if(img.dataset.cover)img.srcset=img.dataset.cover;
+  img.src=img.dataset.full;
+ }
+},{rootMargin:'180px 0px'});
+$$('img[data-full]').forEach(img=>covers.observe(img));
+
+const header=$('header'),reading=$('.reading'),hero=$('.cover'),spot=$('.spot'),camera=$('.camera'),timeline=$('.timeline');
+let scrollFrame=0;
+function position(){
+ scrollFrame=0;
+ const limit=document.documentElement.scrollHeight-innerHeight;
+ const part=limit>0?Math.min(1,Math.max(0,scrollY/limit)):0;
+ header.classList.toggle('scrolled',scrollY>8);
+ reading.style.transform='scaleX('+part+')';
+ track();
+}
+function updatePosition(){if(!scrollFrame)scrollFrame=requestAnimationFrame(position)}
+window.addEventListener('scroll',updatePosition,{passive:true});
+window.addEventListener('resize',updatePosition);
+new ResizeObserver(updatePosition).observe(document.body);
+updatePosition();
+const inView=new IntersectionObserver(entries=>{
+ for(const e of entries)e.target.classList.toggle('asleep',!e.isIntersecting);
+});
+[hero,$('.strip')].forEach(el=>inView.observe(el));
+const pointerOK=matchMedia('(any-hover:hover) and (any-pointer:fine)');
+let pendingMove=0;
+function resetCover(){
+ cancelAnimationFrame(pendingMove);
+ spot.classList.remove('on');
+ camera.style.translate=timeline.style.translate='';
+}
+hero.addEventListener('pointermove',e=>{
+ if(e.pointerType!=='mouse'||!pointerOK.matches||motion.matches||innerWidth<=730)return;
+ cancelAnimationFrame(pendingMove);
+ pendingMove=requestAnimationFrame(()=>{
+  const rect=hero.getBoundingClientRect();
+  const x=e.clientX-rect.left,y=e.clientY-rect.top;
+  const u=x/rect.width-.5,v=y/rect.height-.5;
+  spot.style.transform='translate3d('+x+'px,'+y+'px,0)';
+  spot.classList.add('on');
+  camera.style.translate=(u*13)+'px '+(v*11)+'px';
+  timeline.style.translate=(-u*20)+'px '+(-v*17)+'px';
+ });
+},{passive:true});
+hero.addEventListener('pointerleave',resetCover);
+motion.addEventListener('change',resetCover);
+for(const btn of $$('.btn')){
+ btn.addEventListener('pointermove',e=>{
+  if(e.pointerType!=='mouse'||!pointerOK.matches||motion.matches)return;
+  const r=btn.getBoundingClientRect();
+  btn.style.translate=((e.clientX-r.left)/r.width-.5)*8+'px '+((e.clientY-r.top)/r.height-.5)*6+'px';
+ });
+ btn.addEventListener('pointerleave',()=>btn.style.translate='');
+}
+function playProgress(item){
+ if(activePreview!==item)return;
+ const v=item.player;
+ if(v.duration>0)item.bar.style.transform='scaleX('+Math.min(v.currentTime/v.duration,1)+')';
+ if(!v.paused)item.frame=requestAnimationFrame(()=>playProgress(item));
+}
+
+const cards=$$('#du-an .work-card'),pills=$$('#du-an [data-filter]'),sections=$$('#reels .brand-panel'),modal=$('dialog'),screen=$('.film-screen');
+// One muted clip at a time. Full-length playback stays in the Drive dialog.
+
+let activePreview=null;
+function stopPreview(){
+ const item=activePreview;
+ if(!item)return;
+ activePreview=null;
+ clearTimeout(item.timer);
+ cancelAnimationFrame(item.frame);
+ item.bar.style.transform='scaleX(0)';
+ item.button.classList.remove('previewing');
+ if(!item.player)return;
+ const player=item.player;
+ player.pause();
+ player.removeAttribute('src');
+ player.load();
+ player.remove();
+}
+function preview(button,event){
+ if(event.pointerType!=='mouse'||event.buttons||modal.open||document.hidden||motion.matches)return;
+ if(activePreview?.button===button)return;
+ stopPreview();
+ const src=button.dataset.src;
+ if(!src)return;
+ const item={button,player:null,timer:null,frame:null,bar:button.querySelector('.playline i')};
+ activePreview=item;
+ item.timer=setTimeout(()=>{
+   if(activePreview!==item)return;
+   if(!button.matches(':hover')||modal.open||button.closest('article').hidden||document.hidden){stopPreview();return}
+   const player=document.createElement('video');
+   item.player=player;
+   player.className='preview-clip';
+   player.ariaHidden='true';
+   player.tabIndex=-1;
+   player.muted=true;player.defaultMuted=true;player.playsInline=true;player.loop=true;
+   player.disablePictureInPicture=true;player.disableRemotePlayback=true;
+   const ready=()=>{if(activePreview===item){button.classList.add('previewing');cancelAnimationFrame(item.frame);playProgress(item)}};
+   const fail=()=>{if(activePreview===item)stopPreview()};
+   player.addEventListener('error',fail,{once:true});
+   player.addEventListener('playing',ready);
+   button.appendChild(player);
+   player.src=src;
+   player.play().catch(fail);
+ },85);
+}
+for(const button of $$('button[data-video]')){
+ button.addEventListener('pointerenter',e=>preview(button,e));
+ for(const name of ['pointerleave','pointercancel']){
+   button.addEventListener(name,()=>{if(activePreview?.button===button)stopPreview()});
+ }
+}
+window.addEventListener('blur',stopPreview);
+window.addEventListener('pagehide',stopPreview);
+document.addEventListener('visibilitychange',stopPreview);
+motion.addEventListener('change',stopPreview);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')stopPreview()});
+
+let current;
+const visible=()=>cards.filter(c=>!c.closest('[hidden]')).map(c=>c.querySelector('button'));
+function reveal(el){
+ if(motion.matches||el.matches(':focus-within')||!el.animate)return;
+ if(el.classList.contains('work-card')){el.getAnimations().forEach(a=>a.cancel());el.animate([{transform:'translateY(10px)',opacity:.1},{transform:'none',opacity:1}],{duration:325,delay:+el.dataset.revealStep*34,fill:'backwards',easing:'ease-out'});return}
+ el.animate([{transform:'translateY(25px)',opacity:.06},{transform:'translateY(0)',opacity:1}],{duration:580,delay:Number(el.dataset.revealStep||0)*47,easing:'cubic-bezier(.21,.79,.26,1)',fill:'backwards'});
+}
+const io=new IntersectionObserver(entries=>{
+ for(const item of entries)if(item.isIntersecting){io.unobserve(item.target);reveal(item.target)}
+},{threshold:.03});
+$$('[data-reveal-step],.heading,.reel-name,.contact .wrap').forEach(el=>io.observe(el));
+let keyNow='all', allExpanded=false;
+const moreBrands=$('#more-brands');
+function expandPanel(panel,expanded) {
+ const extra=panel.querySelector('.brand-extra'), btn=panel.querySelector('.brand-more');
+ extra.hidden=!expanded || !extra.children.length;
+ if(btn) { btn.setAttribute('aria-expanded',String(expanded));btn.innerHTML=expanded?'Thu gọn <span aria-hidden="true">↑</span>':'Xem thêm <span aria-hidden="true">→</span>'; }
+}
+function filter(key) {
+ if(!pills.some(btn=>btn.dataset.filter===key))return;
+ keyNow=key;stopPreview();$('#reels').classList.toggle('single-brand',key!=='all'&&sections.filter(g=>g.dataset.category===key).length===1);
+ pills.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.filter===key)));
+ sections.forEach((group,i)=>{
+   group.hidden=key==='all'?!allExpanded&&i>=3:group.dataset.category!==key;
+   expandPanel(group,key!=='all'&&group.dataset.category===key);
+ });
+ moreBrands.hidden=key!=='all'||sections.length<=3;
+ moreBrands.setAttribute('aria-expanded',String(allExpanded));
+ moreBrands.textContent=allExpanded?'Thu gọn danh sách':'Xem thêm các video đã thực hiện';
+ updatePosition();
+}
+moreBrands.addEventListener('click',()=>{allExpanded=!allExpanded;filter('all')});
+sections.forEach(panel=>{
+ const btn=panel.querySelector('.brand-more');
+ if(btn)btn.addEventListener('click',()=>expandPanel(panel,btn.getAttribute('aria-expanded')!=='true'));
+});
+pills.forEach(btn=>btn.addEventListener('click',()=>{
+ const key=btn.dataset.filter;
+ filter(key);
+ try {history.replaceState(history.state,'',key==='all'?'#du-an':'#'+key)}catch(e){}
+}));
+function hash(){
+ const key=location.hash.slice(1);
+ if(!key||key==='du-an'){filter('all');return;}
+ if(pills.some(btn=>btn.dataset.filter===key)){filter(key);$('#du-an').scrollIntoView()}
+}
+window.addEventListener('hashchange',hash);hash();
+function show(b){
+ stopPreview();
+ current=b;
+ $('#film-title').textContent=b.dataset.title;
+ const local=b.dataset.localVideo;
+ const source=$('.source');
+ source.hidden=Boolean(local);
+ if(local){
+   source.removeAttribute('href');
+   const video=document.createElement('video');
+   video.controls=true;video.playsInline=true;video.preload='metadata';
+   video.setAttribute('aria-label',b.dataset.title);
+   video.poster=b.querySelector('img').dataset.full;
+   video.src=b.dataset.localVideo;
+   screen.replaceChildren(video);
+   if(!modal.open)modal.showModal();
+   video.play().catch(()=>{});
+ }else{
+   const url='https://drive.google.com/file/d/'+encodeURIComponent(b.dataset.video)+'/';
+   source.href=url+'view';
+   const frame=document.createElement('iframe');
+   frame.title=b.dataset.title;frame.allow='autoplay; fullscreen';frame.allowFullscreen=true;frame.src=url+'preview';
+   screen.replaceChildren(frame);
+ }
+ $('.prev').disabled=$('.next').disabled=visible().length===1;
+ if(!modal.open)modal.showModal()
+}
+function move(step){const list=visible();if(list.length>1)show(list[(list.indexOf(current)+step+list.length)%list.length])}
+$$('[data-video]').forEach(b=>b.onclick=()=>show(b));
+$('.prev').onclick=()=>move(-1);$('.next').onclick=()=>move(1);
+modal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)});
+modal.addEventListener('click',e=>{
+ if(e.target!==modal)return;
+ const r=modal.getBoundingClientRect();
+ if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()
+});
+modal.addEventListener('close',()=>{screen.replaceChildren();current?.focus({preventScroll:true})});
+})();</script></body></html>
